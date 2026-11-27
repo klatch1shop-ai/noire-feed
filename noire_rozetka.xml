@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 06:20">
+<yml_catalog date="2026-12-05 22:20">
   <shop>
     <name>klatch1 shop</name>
     <company>3721108</company>
@@ -1342,7 +1342,7 @@
         <picture>https://sexopt.com.ua/content/images/33/el12202-43788714276609.jpg</picture>
         <vendor>Passion</vendor>
         <article>EL12202</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Комплект Passion KELLY S/M Чорний (EL12202)</name_ua>
         <name>Комплект Passion KELLY S/M Чорний (EL12202)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Еротичний комплект Passion Erotic Line KELLY SET чорний - нестандартний креативний арт-комплект, немов зійшов зі сторінок журналу абстракціонізму. Це робить його шикарним варіантом, щоб підкреслити власну індивідуальність і оригінальний смак.&lt;/p&gt;
@@ -1525,7 +1525,7 @@
         <picture>https://sexopt.com.ua/content/images/39/el13202-75562913385203.jpg</picture>
         <vendor>Passion</vendor>
         <article>EL13202</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Комплект Passion OFELIA OpenBra S/M Білий (EL13202)</name_ua>
         <name>Комплект Passion OFELIA OpenBra S/M Білий (EL13202)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Неймовірний комплект білизни Passion Erotic Line OFELIA SET WITH OPEN BRA стане як відмінним самостійним костюмом, так і основою для рольового образу. За допомогою такого сету можна з легкістю втілити роль офіціантки, покоївки або медсестри.&lt;/p&gt;
@@ -6555,7 +6555,7 @@
         <param name="Країна виробник">Німеччина</param>
         <param name="Країна реєстрації бренду">Люксембург</param>
       </offer>
-      <offer id="PJ10370" available="true">
+      <offer id="PJ10370" available="false">
         <price>649</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
@@ -6564,7 +6564,7 @@
         <picture>https://sexopt.com.ua/content/images/25/pj10370-77004942090987.jpg</picture>
         <vendor>Pjur</vendor>
         <article>PJ10370</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Лубрикант Pjur Woman Aqua 100 мл (PJ10370)</name_ua>
         <name>Лубрикант Pjur Woman Aqua 100 мл (PJ10370)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Жінкам, які цінують задоволення та піклуються про свою шкіру, рекомендуємо купити лубрикант на водній основі pjur Woman Aqua. Цей продукт характеризується не тільки тривалим ефектом, а й комплексними доглядальними властивостями.&lt;/p&gt;
@@ -13499,7 +13499,7 @@
         <param name="Країна-виробник товару">Польща</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="PS23605" available="true">
+      <offer id="PS23605" available="false">
         <price>499</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -13510,7 +13510,7 @@
         <picture>https://sexopt.com.ua/content/images/48/ps23605-83239622079393.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS23605</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Панчохи Passion ST003 1/2 Чорний (PS23605)</name_ua>
         <name>Панчохи Passion ST003 1/2 Чорний (PS23605)</name>
         <description>&lt;p align=&quot;JUSTIFY&quot; lang=&quot;ru-RU&quot; style=&quot;font-style: normal&quot;&gt;Пропонуємо купити тонкі панчохи від європейського бренду Passion. Модель ST003 nero має елегантний дизайн і дуже зручний фасон. Ажурна гумка шириною 9 см з двома силіконовими смужками, надійно фіксує панчохи на потрібній висоті. Завдяки цьому, виріб вийшов дуже практичним і у той же час стильним. Силіконові вставки дозволяють надягати тонкі панчохи без додаткових аксесуарів, але при бажанні ви можете комбінувати їх з поясом.&lt;/p&gt;
@@ -14668,7 +14668,7 @@
         <picture>https://sexopt.com.ua/content/images/12/ps23901-99134976172129.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS23901</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Комплект Passion Exclusive MORGAN OpenBra L/XL Чорний (PS23901)</name_ua>
         <name>Комплект Passion Exclusive MORGAN OpenBra L/XL Чорний (PS23901)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Пропонуємо купити еротичний комплект PASSION MORGAN SET WITH OPEN BRA. Набір повністю складається з тоненьких ремінців, дуже схожий на бретельки від бюстгальтера. Красиво обрамляє жіночий силует, підкреслюючи принади, а недоліки при такій відвертості не будуть помітні. Смужки прикрашені золотою фурнітурою. Ліф додатково регулюється, в такому комплекті ви точно будете почувати себе комфортно. Оригінальний костюмчик припаде до смаку сміливим жінкам, або тим, хто не боїться експериментів. Всі чарівні інтимні зони відкриті, і чоловік неодмінно захоче вас. Костюм можна не знімати під час сексу, так як не обмежує доступ до ерогенних зон. У комплекті ви будете себе відчувати сексуальною і впевненою.&lt;/p&gt;
@@ -14743,7 +14743,7 @@
         <param name="Країна-виробник товару">Польща</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="PS24001" available="true">
+      <offer id="PS24001" available="false">
         <price>2539</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -14754,7 +14754,7 @@
         <picture>https://sexopt.com.ua/content/images/15/ps24001-74506367438191.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS24001</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Боді Passion Exclusive NORTH L/XL Чорний (PS24001)</name_ua>
         <name>Боді Passion Exclusive NORTH L/XL Чорний (PS24001)</name>
         <description>&lt;p align=&quot;JUSTIFY&quot; lang=&quot;ru-RU&quot; style=&quot;font-style: normal&quot;&gt;Пропонуємо купити сексуальний боді PASSION NORTH BODY чорний, виготовленого з фатину, лами і мережива. Елегантна білизна чорного кольору красиво обрамляє жіночий силует, підкреслюючи достоїнства фігури. Прозорий боді має відкритий бюстгальтер з кісточками, які будуть підтримувати ваші груди, роблячи їх ще більш апетитними та бажаними. У трусиків є розріз в паху, що підсилює відвертість білизни. Боді North розбудить найпалкіші сексуальні фантазії вашого чоловіка, а ви будете відчувати себе ще більш сексуальною у цьому вбранні.&lt;/p&gt;
@@ -14859,7 +14859,7 @@
         <picture>https://sexopt.com.ua/content/images/19/ps24005-85846970942694.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS24005</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Корсет Passion Exclusive NORTH CORSET S/M Чорний (PS24005)</name_ua>
         <name>Корсет Passion Exclusive NORTH CORSET S/M Чорний (PS24005)</name>
         <description>&lt;p align=&quot;JUSTIFY&quot; lang=&quot;ru-RU&quot; style=&quot;font-style: normal&quot;&gt;Пропонуємо купити сексуальний корсет PASSION NORTH CORSET чорний, виготовлений з фатину і лами з мереживними вставками. Елегантна білизна чорного кольору красиво підкреслює всі достоїнства жіночої фігури, вміло маскуючи недоліки. Відвертість білизни зашкалює. Відкритий бюстгальтер з кісточками підтримає вашу груди, роблячи їх ще більш апетитними і бажаними. Стрічки на животі так і ваблять розв&amp;#39;язати їх. Відчуйте себе у новому амплуа! Побачивши вас в такому вбранні, ваш партнер неодмінно захоче вас.&lt;/p&gt;
@@ -15911,7 +15911,7 @@
         <picture>https://sexopt.com.ua/content/images/24/ps24513-98453477668421.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS24513</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Колготки Passion TIOPEN 3/4 Бежевий (PS24513)</name_ua>
         <name>Колготки Passion TIOPEN 3/4 Бежевий (PS24513)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Бежеві однотонні еротичні колготки TIOPEN 006 надають ніжкам приємного матового&amp;nbsp;блиску і відрізняються наявністю вирізу в інтимній зоні, що відкриває доступ до найсолодших місць жіночого тіла. Дама може практикувати найвідвертіші ласки і займатися сексом, не знімаючи білизни. Особливо красиво оформлена область трусиків - тут знаходиться більш щільна тканина з чудовим декором. Стегна обрамляє вишуканий візерунок у класичному стилі з хвилястими контурами. Посадка висока, верхня частина закриває живіт, акуратно стягуючи талію.&lt;/p&gt;
@@ -19651,7 +19651,7 @@
         <picture>https://sexopt.com.ua/content/images/8/ps25702-60759859654267.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS25702</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Комплект Passion DEBY S/M Чорний (PS25702)</name_ua>
         <name>Комплект Passion DEBY S/M Чорний (PS25702)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Рекомендуємо купити комплект DEBY SET black S/M - Passion, що складається зі сміливого бюстгальтера з вирізом, трусиків і неймовірно сексуальної міні-спіднички. Лаковий, але м&amp;#39;який матеріал робить набір особливо пікантним.&lt;/p&gt;
@@ -20013,7 +20013,7 @@
         <picture>https://sexopt.com.ua/content/images/14/ps25805-12993631363288.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS25805</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Корсет Passion DIABOLINA CORSET S/M Чорний (PS25805)</name_ua>
         <name>Корсет Passion DIABOLINA CORSET S/M Чорний (PS25805)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Чекаєте від еротичної білизни вау-ефекту? Тоді вам точно потрібно купити корсет DIABOLINA CORSET black S/M - Passion! Розкішне мереживне обрамлення грудей і незвичайні стрінги з переплетенням на попі, вразять будь-кого. Ідеальне поєднання матеріалів і незвичайний крій - і ви справжня зірка!&lt;/p&gt;
@@ -22352,7 +22352,7 @@
         <picture>https://sexopt.com.ua/content/images/2/ps27302-17464774556672.jpg</picture>
         <vendor>Passion</vendor>
         <article>PS27302</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Боді Passion Exclusive IVENA S/M Чорний (PS27302)</name_ua>
         <name>Боді Passion Exclusive IVENA S/M Чорний (PS27302)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Пропонуємо купити незвичайну портупею-боді зі стреп IVENA black S/M - Passion Exclusive, створену з чуттєвих еластичних ременів, що охоплюють тіло в усіх напрямках. Спокусливо підкреслює груди, робить талію візуально тоншою, а попку - округлою і привабливою. Всі ремені підганяються по фігурі. Портупея-боді зі стреп - стильний, сексуальний і красивий аксесуар, який можна носити так, як тобі хочеться!&lt;/p&gt;
@@ -25146,7 +25146,7 @@
         <param name="Країна-виробник товару">Італія</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="PSS008R" available="true">
+      <offer id="PSS008R" available="false">
         <price>779</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -25156,7 +25156,7 @@
         <picture>https://sexopt.com.ua/content/images/17/pss008r-80330125521198.jpg</picture>
         <vendor>Passion</vendor>
         <article>PSS008R</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Боді Passion S008 Червоний (PSS008R)</name_ua>
         <name>Боді Passion S008 Червоний (PSS008R)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Доповніть ваш щоденний образ кокетливими нотками, купіть еротичні колготки-бодістокінг Passion S008 red. Колготки з високою талією виготовлені з еластичного матеріалу з незвичайним декором у вигляді поєднання ажурної сітки та великих комірок. Тонка еластична сітка щільно облягає ніжки, підкреслюючи їхню стрункість і красу.&lt;/p&gt;
@@ -31176,14 +31176,14 @@
         <param name="Призначення">Масажна</param>
         <param name="Країна реєстрації бренда">Франція</param>
       </offer>
-      <offer id="SO1208" available="true">
+      <offer id="SO1208" available="false">
         <price>49</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://sexopt.com.ua/content/images/30/so1208-95797169835134.jpg</picture>
         <vendor>Plaisirs Secrets</vendor>
         <article>SO1208</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Олія для тіла Plaisirs Secrets Pina Colada 3 мл (SO1208)</name_ua>
         <name>Олія для тіла Plaisirs Secrets Pina Colada 3 мл (SO1208)</name>
         <description>&lt;p&gt;Масажна олія Plaisirs Secrets Pina Colada - масажне масло безпечне при ковтанні. Містить природні афродизіаки. Для масажу та розслаблюючих процедур.&lt;/p&gt;</description>
@@ -33514,7 +33514,7 @@
         <param name="Країна виробник">США</param>
         <param name="Країна реєстрації бренду">США</param>
       </offer>
-      <offer id="SO1484" available="true">
+      <offer id="SO1484" available="false">
         <price>519</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
@@ -33524,7 +33524,7 @@
         <picture>https://sexopt.com.ua/content/images/43/so1484-68119078969363.jpg</picture>
         <vendor>JO</vendor>
         <article>SO1484</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Лубрикант JO Coconut Hybrid ORIGINAL 30 мл (SO1484)</name_ua>
         <name>Лубрикант JO Coconut Hybrid ORIGINAL 30 мл (SO1484)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Лубрикант на комбінованій основі JO Coconut Hybrid &amp;mdash; ORIGINAL засіб, що не містить силікону JO&amp;reg; HYBRID. Це інтимний лубрикант, що використовується як доповнення до природної змазки. Ніжна гладенька текстура та вишуканий аромат кокосу чудово доповнюють атмосферу інтимності та усамітнення. До того ж цей розкішний кремоподібний білий лубрикант чудово підходить для трьох видів пестощів: самостійних, пестощів у парі та/або із застосуванням силіконових іграшок.&lt;/p&gt;
@@ -35800,7 +35800,7 @@
         <picture>https://sexopt.com.ua/content/images/3/so1692-71355266460955.jpg</picture>
         <vendor>JO</vendor>
         <article>SO1692</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Лубрикант JO H2O ORIGINAL 480 мл (SO1692)</name_ua>
         <name>Лубрикант JO H2O ORIGINAL 480 мл (SO1692)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Змазка на водній основі JO H2O &amp;mdash; ORIGINAL &amp;mdash; це інтимний лубрикант на водній основі, замінює та доповнює природну змазку. Виготовлений з використанням гліцерину виключно рослинного походження. Цей лубрикант, що користується великою популярністю, забезпечує комфортне, ніжне ковзання й не залишає відчуття липкості.&lt;/p&gt;
@@ -36804,7 +36804,7 @@
         <param name="Країна-виробник">Франція</param>
         <param name="Країна реєстрації бренда">Франція</param>
       </offer>
-      <offer id="SO1839" available="false">
+      <offer id="SO1839" available="true">
         <price>639</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -36813,7 +36813,7 @@
         <picture>https://sexopt.com.ua/content/images/29/so1839-76367178224745.jpg</picture>
         <vendor>Plaisirs Secrets</vendor>
         <article>SO1839</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Олія для тіла Plaisirs Secrets Exotic Fruits 59 мл (SO1839)</name_ua>
         <name>Олія для тіла Plaisirs Secrets Exotic Fruits 59 мл (SO1839)</name>
         <description>&lt;p align=&quot;JUSTIFY&quot; lang=&quot;ru-RU&quot; style=&quot;font-style: normal&quot;&gt;Масажна олія Plaisirs Secrets Exotic Fruits (59 мл) - масажне&amp;nbsp;масло&amp;nbsp;безпечне&amp;nbsp;при ковтанні. Містить природні афродизіаки. Для масажу та розслаблюючих процедур. Флакон зручного формату ідеально підійде, щоби взяти його з собою на відпочинок. Запакована у гарну подарункову коробку.&lt;/p&gt;
@@ -36982,7 +36982,7 @@
         <param name="Країна виробник">Франція</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SO1898" available="false">
+      <offer id="SO1898" available="true">
         <price>459</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
@@ -36990,7 +36990,7 @@
         <picture>https://sexopt.com.ua/content/images/45/so1898-35574570778937.jpg</picture>
         <vendor>Lubrix</vendor>
         <article>SO1898</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Лубрикант Lubrix 100 мл (SO1898)</name_ua>
         <name>Лубрикант Lubrix 100 мл (SO1898)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Лубрикант Lubrix - відмінна змазка високої якості французького виробництва. Добре імітує природну змазку. Лубрикант на водній основі, можна використовувати з іграшками, не руйнує презерватив.&lt;/p&gt;
@@ -37070,7 +37070,7 @@
         <param name="Країна виробник">Франція</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SO1900" available="false">
+      <offer id="SO1900" available="true">
         <price>319</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
@@ -37078,7 +37078,7 @@
         <picture>https://sexopt.com.ua/content/images/22/so1900-72789636964748.jpg</picture>
         <vendor>Lubrix</vendor>
         <article>SO1900</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Лубрикант Lubrix ANAL GEL 50 мл (SO1900)</name_ua>
         <name>Лубрикант Lubrix ANAL GEL 50 мл (SO1900)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Lubrix Anal Gel - анальний гель-лубрикант на водній основі зробить максимально комфортним анальний секс. Він забезпечує чудове тривале ковзання і зволоження. Засіб сумісний з презервативами і його сміливо можна використовувати з секс-іграшками. Після використання він легко змивається, не залишаючи слідів на одязі і постільній білизні.&lt;/p&gt;
@@ -37218,7 +37218,7 @@
         <param name="Країна виробник">Франція</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SO1904" available="false">
+      <offer id="SO1904" available="true">
         <price>869</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
@@ -37226,7 +37226,7 @@
         <picture>https://sexopt.com.ua/content/images/37/so1904-80480482086859.jpg</picture>
         <vendor>Lubrix</vendor>
         <article>SO1904</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Лубрикант Lubrix c LUBRIFIST 200 мл (SO1904)</name_ua>
         <name>Лубрикант Lubrix c LUBRIFIST 200 мл (SO1904)</name>
         <description>&lt;div class=&quot;item-description-content&quot;&gt;
@@ -38413,7 +38413,7 @@
         <picture>https://sexopt.com.ua/content/images/3/so2093-84678099388495.jpg</picture>
         <vendor>JO</vendor>
         <article>SO2093</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Лубрикант JO PREMIUM ORIGINAL 60 мл (SO2093)</name_ua>
         <name>Лубрикант JO PREMIUM ORIGINAL 60 мл (SO2093)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;JO&amp;reg; PREMIUM &amp;mdash; це інтимний лубрикант на основі силікону, що використовується як доповнення до природної змазки для отримання більшого задоволення від інтимної близькості. Забезпечує довге ніжне оліїсте ковзання, водостійкий, ідеально підходить для пестощів у нестандартних умовах. JO&amp;reg; PREMIUM не містить консервантів і виготовлений із застосуванням силікону лише найвищої якості. Невеликої кількості вистачає надовго!&lt;/p&gt;
@@ -39173,7 +39173,7 @@
         <param name="Країна-виробник товару">Китай</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SO2259" available="false">
+      <offer id="SO2259" available="true">
         <price>379</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -39182,7 +39182,7 @@
         <picture>https://sexopt.com.ua/content/images/5/so2259-83906077396808.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SO2259</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret DANUTA Червоний (SO2259)</name_ua>
         <name>Трусики Fashion Secret DANUTA Червоний (SO2259)</name>
         <description>&lt;p align=&quot;JUSTIFY&quot; lang=&quot;ru-RU&quot; style=&quot;font-style: normal&quot;&gt;Якщо ви любите невеликі й акуратні трусики з родзинкою, то вам точно варто придбати трусики-стрінги Fashion Secret DANUTA Red. Мініатюрні, з мереживною квіткою і подвійною Т-лінією, вони прикрасять вашу фігуру і налаштують на еротичний лад.&lt;/p&gt;
@@ -39945,7 +39945,7 @@
         <picture>https://sexopt.com.ua/content/images/27/so2371-44358141759290.jpg</picture>
         <vendor>Exsens</vendor>
         <article>SO2371</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Мигдальна Exsens Amethyst Sweet Almond 100 мл (SO2371)</name_ua>
         <name>Мигдальна Exsens Amethyst Sweet Almond 100 мл (SO2371)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Подаруйте собі і своєму партнерові моменти ніжності і чуттєвості! Якщо ви вирішите придбати масажну олію Exsens Amethyst Sweet Almond (розслаблюючу, з аметистом), ви забезпечите собі неймовірне розслаблення і відчуття благополуччя, яке наповнить вас після легкого масажу. Тонкий мигдальний аромат створює безтурботну атмосферу, аметист сприяє релаксу, а органічні речовини, у тому числі мигдальна олія, роблять шкіру ніжною і бархатистою.&lt;/p&gt;
@@ -41074,7 +41074,7 @@
         <picture>https://sexopt.com.ua/content/images/12/so2501-25347514923084.jpg</picture>
         <vendor>Shunga</vendor>
         <article>SO2501</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Олія для тіла Shunga Aphrodisiac Warming Oil Caramel Kisses 100 мл (SO2501)</name_ua>
         <name>Олія для тіла Shunga Aphrodisiac Warming Oil Caramel Kisses 100 мл (SO2501)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Олія з афродизіаками &amp;laquo;Карамельний поцілунок&amp;raquo;. Олія для тіла з натуральними смаковими добавками. Ідеально підходить для використання на ерогенних зонах. Зігрівальний ефект виникає завдяки теплому диханню. Чудовий смак. Посилює відчуття. Не містить цукру. Використовуйте під час попередніх пестощів, щоб посилити відчуття і подовжити насолоду. Нанесіть невелику кількість олії на все тіло і, особливо, на ерогенні зони. Починає діяти від гарячого дихання ніжних інтимних поцілунків.&lt;/p&gt;
@@ -41474,7 +41474,7 @@
         <picture>https://sexopt.com.ua/content/images/20/so2507-83497086239694.jpg</picture>
         <vendor>Shunga</vendor>
         <article>SO2507</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Олія для тіла Shunga Kissable Massage Cream Intoxicating Chocolate 200 мл (SO2507)</name_ua>
         <name>Олія для тіла Shunga Kissable Massage Cream Intoxicating Chocolate 200 мл (SO2507)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Ця серія кремів створена Shunga Erotic art спеціально для оральних насолод. Крім чудових чуттєвих ароматів, креми цієї лінійки мають відмінний смак &amp;laquo;П&amp;rsquo;янкий шоколад&amp;raquo;. Креми виготовляються лише з натуральних компонентів. Оральний секс з використанням цього продукту принесе ще більше, ні з чим незрівнянне задоволення!&lt;/p&gt;
@@ -41601,14 +41601,14 @@
         <param name="Країна-виробник">Канада</param>
         <param name="Країна реєстрації бренда">Канада</param>
       </offer>
-      <offer id="SO2509" available="true">
+      <offer id="SO2509" available="false">
         <price>1139</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
         <picture>https://sexopt.com.ua/content/images/22/so2509-91638718098944.jpg</picture>
         <vendor>Shunga</vendor>
         <article>SO2509</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Олія для тіла Shunga Kissable Massage Cream Almond Sweetness 200 мл (SO2509)</name_ua>
         <name>Олія для тіла Shunga Kissable Massage Cream Almond Sweetness 200 мл (SO2509)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Ця серія кремів створена Shunga Erotic art спеціально для оральних насолод. Крім чудових чуттєвих ароматів, креми цієї лінійки мають відмінний смак &amp;laquo;Мигдальна насолода&amp;raquo;. Креми виготовляються лише з натуральних компонентів. Оральний секс з використанням цього продукту принесе ще більше, ні з чим незрівнянне задоволення!&lt;/p&gt;
@@ -41856,14 +41856,14 @@
         <param name="Країна виробник">Канада</param>
         <param name="Країна реєстрації бренду">Канада</param>
       </offer>
-      <offer id="SO2529" available="true">
+      <offer id="SO2529" available="false">
         <price>949</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
         <picture>https://sexopt.com.ua/content/images/41/so2529-55244779597932.jpg</picture>
         <vendor>Shunga</vendor>
         <article>SO2529</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Лубрикант Shunga Toko AQUA 165 мл (SO2529)</name_ua>
         <name>Лубрикант Shunga Toko AQUA 165 мл (SO2529)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Зволожувальний лубрикант Shunga Aqua створений для того, щоб зробити вашу інтимну близькість ще приємнішою. Поповнюючи нестачу природноЇ жіночої змазки, водний лубрикант забезпечує тривале ковзання, а також захищає шкіру від мікротріщин та пошкоджень.&lt;/p&gt;
@@ -45868,14 +45868,14 @@
         <param name="Країна виробник">США</param>
         <param name="Країна реєстрації бренду">США</param>
       </offer>
-      <offer id="SO3285" available="true">
+      <offer id="SO3285" available="false">
         <price>2429</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
         <picture>https://sexopt.com.ua/content/images/16/so3285-22767624799042.jpg</picture>
         <vendor>Sensuva</vendor>
         <article>SO3285</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Лубрикант Sensuva Premium Silicone 240 мл (SO3285)</name_ua>
         <name>Лубрикант Sensuva Premium Silicone 240 мл (SO3285)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Суперчистий, суперскользящий, без смаку і запаху &amp;mdash; пропонуємо купити лубрикант на силіконовій основі Sensuva - Premium Silicone. Він створений з використанням трьох медичних силіконів вищої якості і забезпечує тривале ковзання. Приємна шовковиста текстура робить використання особливо приємним.&lt;/p&gt;
@@ -49522,7 +49522,7 @@
         <picture>https://sexopt.com.ua/content/images/26/so3935-58085103330785.jpg</picture>
         <vendor>Shunga</vendor>
         <article>SO3935</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Олія для тіла Shunga Romance Sparkling Strawberry Wine 240 мл (SO3935)</name_ua>
         <name>Олія для тіла Shunga Romance Sparkling Strawberry Wine 240 мл (SO3935)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Масажна олія зі 100% натуральних компонентів Shunga Romance &amp;ndash; Sparkling Strawberry Wine з романтичним та принадним ароматом шампанського та полуниці. Розкішна ніжна текстура сприяє рівномірному та легкому нанесенню, чудово зволожує та пом&amp;#39;якшує шкіру, не залишаючи жирного блиску. Олія ідеально підходить для розслаблювального масажу, а також для пристрасних і чуттєвих ласк, котрі хвилюють уяву. Для яскравіших відчуттів олію можна злегка підігріти або потримати в долонях, щоб вона прийняла температуру вашого тіла.&lt;/p&gt;</description>
@@ -50321,7 +50321,7 @@
         <param name="Матеріал">Атлас</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SO4062" available="false">
+      <offer id="SO4062" available="true">
         <price>399</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -50330,7 +50330,7 @@
         <picture>https://sexopt.com.ua/content/images/6/so4062-24694249622758.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SO4062</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Nadia Червоний (SO4062)</name_ua>
         <name>Трусики Fashion Secret Nadia Червоний (SO4062)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Скромна і одночасно разюче сексуальна білизна? Будь ласка! Рекомендуємо придбати трусики з відкритою попкою Fashion Secret Nadia Red - шикарну модель, що підкреслює талію і відкриває попку для грайливих ласк. Зручні і інтригуючі, ці трусики стануть справжньою зброєю спокусниці!&lt;/p&gt;
@@ -55393,7 +55393,7 @@
         <param name="Матеріал">Бавовна</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SO4220" available="true">
+      <offer id="SO4220" available="false">
         <price>999</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -55406,7 +55406,7 @@
         <picture>https://sexopt.com.ua/content/images/27/so4220-53220935131891.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO4220</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Топ Passion PS004 M M Чорний (SO4220)</name_ua>
         <name>Топ Passion PS004 M M Чорний (SO4220)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Пропонуємо купити спортивний топ з широкою гумкою PS004 TOP black - по-справжньому зручну модель з еластичної бавовни на широких бретелях. Ніяких кісточок, тонких резинок і застібок! Він ідеально сідає по фігурі і підтримує груди, за рахунок широкої гумки і якісного матеріалу.&lt;/p&gt;
@@ -57534,7 +57534,7 @@
         <param name="Матеріал">Бавовна</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SO4252" available="true">
+      <offer id="SO4252" available="false">
         <price>699</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -57547,7 +57547,7 @@
         <picture>https://sexopt.com.ua/content/images/7/so4252-32951396586397.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO4252</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Трусики Passion PS007 PANTIES M M Синій (SO4252)</name_ua>
         <name>Трусики Passion PS007 PANTIES M M Синій (SO4252)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Пропонуємо купити спортивні трусики-стрінги з еластичної бавовни PS007 PANTIES з комфортною широкою гумкою. Вони підкреслюють жіночні форми, завдяки вдалому крою і, при цьому, будуть зручні і не будуть вовтузитися або з&amp;#39;їжджати. Еластична бавовна дуже комфортно відчувається на тілі, а бавовняна ластка гігієнічна і безпечна.&lt;/p&gt;
@@ -60616,7 +60616,7 @@
         <param name="Країна-виробник товару">Китай</param>
         <param name="Країна реєстрації бренду">Німеччина</param>
       </offer>
-      <offer id="SO4380" available="true">
+      <offer id="SO4380" available="false">
         <price>759</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -60626,7 +60626,7 @@
         <picture>https://sexopt.com.ua/content/images/35/so4380-26269764262507.jpg</picture>
         <vendor>Penthouse</vendor>
         <article>SO4380</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Боді Penthouse Turned On M/L Чорний (SO4380)</name_ua>
         <name>Боді Penthouse Turned On M/L Чорний (SO4380)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Мрієте вразити вашого партнера сміливим та диявольськи сексуальним вбранням? Тоді рекомендуємо купити мегасексуальний боді з відкритими грудьми та спиною Penthouse - Turned On Black M/L. Відвертий боді дозволить вам створити хвилююче-пікантний образ, при цьому не залишаючи ніяких загадок.&lt;/p&gt;
@@ -61163,7 +61163,7 @@
         <picture>https://sexopt.com.ua/content/images/7/so4487-20060253360184.jpg</picture>
         <vendor>JO</vendor>
         <article>SO4487</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Лубрикант JO Xtra Silky Silicone 30 мл (SO4487)</name_ua>
         <name>Лубрикант JO Xtra Silky Silicone 30 мл (SO4487)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Представляємо унікальну змазку, ідеально чисту та збагачену вітаміном Е. Якщо вам потрібне ідеальне та довге ковзання, шовковисті дотики та найкращий склад без домішок, то рекомендуємо купити лубрикант на силіконовій основі JO Xtra Silky Silicone. Його інгредієнти &amp;mdash; тільки силікон та вітамін Е. Він приємний на дотик, прозорий та підходить для будь-яких видів сексу, навіть у воді!&lt;/p&gt;
@@ -62455,7 +62455,7 @@
         <param name="Матеріал">95% поліамід 5% еластан Розмір: єдиний (на макс</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SO4715" available="false">
+      <offer id="SO4715" available="true">
         <price>349</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -62464,7 +62464,7 @@
         <picture>https://sexopt.com.ua/content/images/46/77811830958741.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SO4715</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Annette Чорний (SO4715)</name_ua>
         <name>Трусики Fashion Secret Annette Чорний (SO4715)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Бажаєш зробити ніч з твоїм партнером яскравішою? Якщо придбати трусики з доступом Fashion Secret Annette Black від бренду нижньої білизни Fashion Secret, ти зможеш сама встановлювати правила сексуальної гри.&lt;/p&gt;
@@ -62547,7 +62547,7 @@
         <param name="Матеріал">95% поліамід 5% еластан Розмір: єдиний (на макс</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SO4717" available="false">
+      <offer id="SO4717" available="true">
         <price>399</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -62556,7 +62556,7 @@
         <picture>https://sexopt.com.ua/content/images/48/22619804063080.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SO4717</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Sophie Червоний (SO4717)</name_ua>
         <name>Трусики Fashion Secret Sophie Червоний (SO4717)</name>
         <description>&lt;p&gt;Красива білизна дарує жінкам впевненість в собі, навіть коли воно приховано під одягом. А якщо білизна може дарувати не тільки естетичне, але і сексуальне задоволення? Не знали? Тоді варто придбати трусики з перлинами і доступом Fashion Secret Sophie Red від бренду нижньої білизни Fashion Secret.&lt;/p&gt;
@@ -65117,7 +65117,7 @@
         <picture>https://sexopt.com.ua/content/images/17/so4874-99025761036750.jpg</picture>
         <vendor>Love To Love</vendor>
         <article>SO4874</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Кокосова Love To Love TICKLE MY COCONUT 150 мл (SO4874)</name_ua>
         <name>Кокосова Love To Love TICKLE MY COCONUT 150 мл (SO4874)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;У нашому магазині ви можете придбати масажну піну Love To Love TICKLE MY BODY COCONUT. Цей продукт кардинально відрізняється від звичного масажного масла. Своєю повітряною консистенцією піна нагадує збиті вершки. Бульбашки масажної піни лопаються, викликаючи приємний лоскотливий ефект на шкірі. Вона має легкий, але при цьому дуже стійкий аромат.&lt;/p&gt;
@@ -66679,7 +66679,7 @@
         <picture>https://sexopt.com.ua/content/images/40/so5094-69270642508125.jpg</picture>
         <vendor>Love To Love</vendor>
         <article>SO5094</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Олія для тіла Love To Love Me Tender Coconut 10 мл (SO5094)</name_ua>
         <name>Олія для тіла Love To Love Me Tender Coconut 10 мл (SO5094)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Якщо ви мрієте про романтичне побачення із чуттєвим масажем, то ми рекомендуємо купити масажну олію Love To Love &amp;mdash; Love Me Tender&amp;nbsp; Coconut (10 мл) з ароматом кокоса. Ароматна зволожувальна та зігрівальна олія стане справжньою родзинкою побачення. Подуйте на ділянку тіла, яку масажуєте, і ваш партнер відчує приємне тепло.&lt;/p&gt;
@@ -77081,7 +77081,7 @@
         <picture>https://sexopt.com.ua/content/images/7/so5691-61043387930414.jpg</picture>
         <vendor>Swiss Navy</vendor>
         <article>SO5691</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Лубрикант Swiss Navy Premium Anal 473 мл (SO5691)</name_ua>
         <name>Лубрикант Swiss Navy Premium Anal 473 мл (SO5691)</name>
         <description>&lt;p&gt;Довго, м&amp;#39;яко і з задоволенням &amp;mdash; саме такий анальний секс ви отримаєте, якщо вирішите купити анальний лубрикант на силіконовій основі Swiss Navy Premium Anal. До складу входить два типи силікону, які забезпечують максимально довге і м&amp;#39;яке ковзання, вітамін Е для додаткового зволоження, а також олія листя гвоздики, відоме антибактеріальним та ранозагоювальним ефектом. Розфасований у великий флакон з дозатором.&lt;/p&gt;
@@ -86836,7 +86836,7 @@
         <param name="Країна-виробник">Іспанія</param>
         <param name="Країна реєстрації бренда">Іспанія</param>
       </offer>
-      <offer id="SO5906" available="false">
+      <offer id="SO5906" available="true">
         <price>869</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -86848,7 +86848,7 @@
         <picture>https://sexopt.com.ua/content/images/11/so5906-91897934610335.jpg</picture>
         <vendor>Bijoux Indiscrets</vendor>
         <article>SO5906</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Олія для тіла Bijoux Indiscrets Slow Sex Warming massage oil 50 мл (SO5906)</name_ua>
         <name>Олія для тіла Bijoux Indiscrets Slow Sex Warming massage oil 50 мл (SO5906)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Перетворіть вашу спальню на тропічний рай, а тіло вашого партнера - на екзотичний десерт, купіть їстівну масажну олію Bijoux Indiscrets Slow Sex Warming massage oil. Зігрівальний ефект олії посилює задоволення від дотиків, розслабляє і надає шкірі оксамитовості із солодкувато-кокосовими нотками. Чудова новина для шанувальників орального сексу - олія приємна на смак і повністю безпечна.&lt;/p&gt;
@@ -87492,14 +87492,14 @@
         <param name="Країна виробник">Іспанія</param>
         <param name="Країна реєстрації бренду">Іспанія</param>
       </offer>
-      <offer id="SO5947" available="false">
+      <offer id="SO5947" available="true">
         <price>29</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
         <picture>https://sexopt.com.ua/content/images/24/so5947-85594233792681.jpg</picture>
         <vendor>Bijoux Indiscrets</vendor>
         <article>SO5947</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <name_ua>Лубрикант Bijoux Indiscrets Slow Sex Finger play gel 2 мл (SO5947)</name_ua>
         <name>Лубрикант Bijoux Indiscrets Slow Sex Finger play gel 2 мл (SO5947)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Зміцніть збудження і подовжте задоволення від мануальних пестощів, купіть пробник гель-змазки&amp;nbsp;для мастурбації Bijoux Indiscrets Slow Sex. Лубрикант&amp;nbsp;на водній основі збільшує кількість природної змазки у жінки, робить дотики до клітора, вульви, пеніса більш чуттєвими та ніжними. Алое вера, що входить до складу гелю, забезпечує зволоження та догляд за шкірою інтимних зон.&lt;/p&gt;
@@ -101360,7 +101360,7 @@
         <picture>https://sexopt.com.ua/content/images/36/15774371283000.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SO6604</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Рукавички Art of Sex Lora M Червоний (SO6604)</name_ua>
         <name>Рукавички Art of Sex Lora M Червоний (SO6604)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Сексуальні вінілові рукавички &amp;ndash; це справжній витвір мистецтва. Вінілові рукавички здатні доповнити найсміливіший образ і зробити його незабутнім та феєричним. Яскравий акцент приверне увагу до ваших рук, підкресливши їхню красу і крихкість. Витончені рукавички з вінілу стануть ідеальним доповненням до вінілових рольових костюмів або сексуальної спідньої білизни.&lt;/p&gt;</description>
@@ -101449,7 +101449,7 @@
         <picture>https://sexopt.com.ua/content/images/36/so6632-28337070328596.jpg</picture>
         <vendor>Bijoux Indiscrets</vendor>
         <article>SO6632</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Алое Bijoux Indiscrets Sex au Naturel Revitalizing Massage Drops 30 мл (SO6632)</name_ua>
         <name>Алое Bijoux Indiscrets Sex au Naturel Revitalizing Massage Drops 30 мл (SO6632)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Знайти ідеальний засіб, який одночасно доглядає за ніжною шкірою інтимних зон, зберігає нормальний рівень рН і водночас є універсальною змазкою, яку можна використовувати під час сексу та з іграшками з будь-яких матеріалів &amp;mdash; ще вчора здавалося нездійсненним завданням. Але вже сьогодні ми пропонуємо вам купити відновлювальні краплі для інтимного масажу Bijoux Indiscrets Sex au Naturel &amp;mdash; Revitalizing Intimate Massage Drops &amp;mdash; інтимний лубрикант на водній основі, який легко задовольнить усі ці вимоги. Що являють собою відновлювальні краплі? Це одночасно інтимна змазка та гель на основі натуральних інгредієнтів високої якості, головним секретом якої є молекула SyriCalm&amp;trade;, отримана з Poria Cocos та Phragmites. Багатофункціональна молекула SyriCalm&amp;trade; посилює захист, заспокоює подразнену шкіру та зменшує запалення.&lt;/p&gt;
@@ -103129,7 +103129,7 @@
         <param name="Країна виробник">США</param>
         <param name="Країна реєстрації бренду">США</param>
       </offer>
-      <offer id="SO6767" available="true">
+      <offer id="SO6767" available="false">
         <price>599</price>
         <currencyId>UAH</currencyId>
         <categoryId>3</categoryId>
@@ -103140,7 +103140,7 @@
         <picture>https://sexopt.com.ua/content/images/21/so6767-39078589697089.jpg</picture>
         <vendor>JO</vendor>
         <article>SO6767</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Жожоба JO Aromatix Massage Oil Chocolate 120 мл (SO6767)</name_ua>
         <name>Жожоба JO Aromatix Massage Oil Chocolate 120 мл (SO6767)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Прелюдія &amp;mdash; це подорож, повна задоволення. Вирушайте в цю подорож разом із партнером &amp;mdash; купіть натуральну масажну олію JO Aromatix &amp;mdash; Massage Oil &amp;mdash; Chocolate. Завдяки унікальному поєднанню натуральних олій і приємного аромату масажна олія з лінійки JO Aromatix може перетворити інтимну близькість на захопливий чуттєвий досвід, а тіло вашого партнера &amp;mdash; на чудовий &amp;laquo;десерт&amp;raquo;. Натуральні олії сої, маракуї, жожоба, насіння фісташки, олія солодкого мигдалю, кокосова та оливкова олія &amp;mdash; ​​це справжній вітамінний бум, який живить, зволожує, доглядає і надає регенерувальну дію на шкіру.&lt;/p&gt;
@@ -106649,7 +106649,7 @@
         <picture>https://sexopt.com.ua/content/images/18/so7090-93753219607019.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO7090</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Боді Passion ECO S003 Чорний (SO7090)</name_ua>
         <name>Боді Passion ECO S003 Чорний (SO7090)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Внесіть у свій щоденний образ трохи зухвалості та провокації, купіть еротичні колготки-бодістокінг Passion ECO S003. Еротичні колготки з нової екологічної колекції Passion &amp;mdash; це приємний еластичний матеріал, висока талія та плетіння з великих круглих комірок, які ідеально підкреслюють красу жіночих ніжок.&lt;/p&gt;
@@ -114445,7 +114445,7 @@
         <param name="Країна-виробник товару">Україна</param>
         <param name="Країна реєстрації бренду">Україна</param>
       </offer>
-      <offer id="SO7481" available="false">
+      <offer id="SO7481" available="true">
         <price>909</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -114454,7 +114454,7 @@
         <picture>https://sexopt.com.ua/content/images/26/so7481-73097140829681.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SO7481</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Спідниця Art of Sex Stela 2XL Червоний (SO7481)</name_ua>
         <name>Спідниця Art of Sex Stela 2XL Червоний (SO7481)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Спідниця Art of Sex - Stella зшита з високоякісного вінілу. Ідеально комфортна посадка не сковує рухи, а дозволяє вільно рухатися і почувати себе комфортно. Коротенька спідничка буде однаково спокусливо виглядати як в парі з вініловим бра або топом, так і з мереживною білизною. А доповнивши образ інтимними іграшками, ви можете створити безліч варіантів сценаріїв для небанального отримання задоволення.&lt;/p&gt;
@@ -114814,7 +114814,7 @@
         <picture>https://sexopt.com.ua/content/images/4/so7552-73027965617437.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO7552</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Боді Passion BRUNO L/XL Чорний (SO7552)</name_ua>
         <name>Боді Passion BRUNO L/XL Чорний (SO7552)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Чоловіче відкрите боді Passion Bruno &amp;mdash; це справжній хіт, який можна купити на нашому сайті просто зараз. Мінімалістичне, але дуже сексуальне, воно підкреслить усі переваги вашого тіла. Класичний крій цієї моделі з відкритою спиною й низьким відвертим вирізом приховує сюрприз: боді виконане у вигляді вінілових мінітрусиків, що спокусливо відкривають сідниці. Еластичний матеріал чорного кольору завдяки &amp;laquo;мокрому&amp;raquo; ефекту розкішно підкреслить вашу принаду, а стильні нерегульовані шлейки з логотипом Passion надають образу грайливості та довершеності. Завдяки перехрещеним на спині шлейкам навіть таке мінімалістичне боді може стати справжньою знахідкою в процесі сексуальної гри.&lt;/p&gt;
@@ -115616,7 +115616,7 @@
         <picture>https://sexopt.com.ua/content/images/21/so7569-22642168316079.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO7569</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Passion SHORT JAMES XXL/XXXL Чорний (SO7569)</name_ua>
         <name>Passion SHORT JAMES XXL/XXXL Чорний (SO7569)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Навіть чоловічі класичні труси-шортики можуть бути стильними, сексуальними й оригінальними. Щоб у цьому переконатися, досить купити чоловічі прозорі боксери Passion Short James.&amp;nbsp;&amp;nbsp;&lt;/p&gt;
@@ -116464,7 +116464,7 @@
         <picture>https://sexopt.com.ua/content/images/1/so7599-51748035578543.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO7599</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Трусики Passion SLIP TIMMY XXL/XXXL Чорний (SO7599)</name_ua>
         <name>Трусики Passion SLIP TIMMY XXL/XXXL Чорний (SO7599)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Чоловічі сліпи на блискавці Passion Slip Timmy &amp;mdash; це закриті трусики з екошкіри та сітки, але вони не такі прості, як здаються на перший погляд. Якщо ви давно хотіли придбати нестандартну еротичну білизну, то чоловічі сліпи на блискавці Passion Slip Timmy &amp;mdash; якраз та модель, з якої можна почати свій захопливий шлях до світу латексу, стреп і мережива.&lt;br /&gt;
@@ -117467,7 +117467,7 @@
         <picture>https://sexopt.com.ua/content/images/39/so7637-58310984359602.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO7637</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Трусики Passion THONG BILL S/M Чорний (SO7637)</name_ua>
         <name>Трусики Passion THONG BILL S/M Чорний (SO7637)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Рекомендуємо купити чоловічі трусики танга з підв&amp;rsquo;язкою Passion Thong Bill, щоб відчути свою унікальність і сексуальність.&lt;/p&gt;
@@ -120230,7 +120230,7 @@
         <param name="Країна-виробник товару">Тайвань</param>
         <param name="Країна реєстрації бренду">США</param>
       </offer>
-      <offer id="SO7910" available="true">
+      <offer id="SO7910" available="false">
         <price>929</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -120243,7 +120243,7 @@
         <picture>https://sexopt.com.ua/content/images/23/so7910-11168785923061.jpg</picture>
         <vendor>Leg Avenue</vendor>
         <article>SO7910</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Колготки Leg Avenue Heart one size Білий (SO7910)</name_ua>
         <name>Колготки Leg Avenue Heart one size Білий (SO7910)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Якщо хочете додати шарму та романтики вашому вбранню, рекомендуємо купити ажурні колготки із сердечками Leg Avenue Heart. Одночасно ніжні та сексуальні, ці колготки ідеально доповнять будь-який образ від сукні &amp;laquo;лоліта&amp;raquo; до еротичного костюма для особливих моментів. Висока посадка та плоска резинка створюють рівну лінію стегна та підкреслюють талію. Матеріал комфортний та дихаючий.&lt;/p&gt;
@@ -136141,7 +136141,7 @@
         <picture>https://sexopt.com.ua/content/images/13/so8493-22454547782262.jpg</picture>
         <vendor>Passion</vendor>
         <article>SO8493</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Колготки Passion 1/2 Чорний (SO8493)</name_ua>
         <name>Колготки Passion 1/2 Чорний (SO8493)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Додайте трохи сміливості та провокації у ваш повсякденний образ із колготками, представленими в колекції Passion. Ми пропонуємо купити колготки з відкритим доступом TIOPEN 020 black 3/4 (20 den) з високою талією, які оживлять ваш стиль завдяки контрастній чорній смузі./ TIOPEN 019 black 1/2 / 3/4 (20 den) зі смугою, які імітують підв&amp;rsquo;язку панчіх із малюнком милих, маленьких сердечок. Ця модель, що поєднує класичний стиль та спокусу, ідеально підходить як для ділового костюма, так і для еротичного образу. Дозвольте собі виділитися з Passion і додати нотку спокуси у ваш одяг.&lt;/p&gt;
@@ -140699,7 +140699,7 @@
         <picture>https://sexopt.com.ua/content/images/37/so8657-32374624239695.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SO8657</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Комплект Obsessive Lacelove cupless 3-pcs XL/2XL Червоний (SO8657)</name_ua>
         <name>Комплект Obsessive Lacelove cupless 3-pcs XL/2XL Червоний (SO8657)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Кажуть, що немає нічого сексуальнішого за червону білизну! Пропонуємо купити комплект білизни Obsessive Lacelove cupless 3-pcs set, що складається з бюстгальтера, стрінгів та пояса для панчіх.&lt;/p&gt;
@@ -143372,7 +143372,7 @@
         <picture>https://sexopt.com.ua/content/images/37/so9025-83519964506880.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SO9025</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Боді Obsessive Ingridia crotchless teddy XS/S Червоний (SO9025)</name_ua>
         <name>Боді Obsessive Ingridia crotchless teddy XS/S Червоний (SO9025)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Рекомендуємо купити боді з доступом Obsessive Ingridia crotchless teddy &amp;mdash; чудову білизну для шикарної вас. Це приголомшливе боді навряд чи залишить байдужим вашого партнера: гарний крій і текстура тканини, пікантні деталі та яскравий колір, що манить, роблять цю білизну особливою.&lt;/p&gt;
@@ -145315,7 +145315,7 @@
         <picture>https://sexopt.com.ua/content/images/24/so9104-87368800903842.jpg</picture>
         <vendor>Leg Avenue</vendor>
         <article>SO9104</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Топ Leg Avenue Long Sleeves T-Shiets One Size Чорний (SO9104)</name_ua>
         <name>Топ Leg Avenue Long Sleeves T-Shiets One Size Чорний (SO9104)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Рекомендуємо купити сітчастий топ Leg Avenue Long Sleeves T-Shirts &amp;mdash; ідеальний для інтимної зустрічі та сексуальних образів на кожен день.&lt;/p&gt;
@@ -148405,7 +148405,7 @@
         <picture>https://sexopt.com.ua/content/images/11/so9343-19842269716274.jpg</picture>
         <vendor>Bijoux Indiscrets</vendor>
         <article>SO9343</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Олія для тіла Bijoux Indiscrets Light my Fire Strawberry Bubblegum 100 мл (SO9343)</name_ua>
         <name>Олія для тіла Bijoux Indiscrets Light my Fire Strawberry Bubblegum 100 мл (SO9343)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Хочете знайти щось особливе для ніжного масажу та оральних пестощів? Рекомендуємо купити розігрівальну олію Bijoux Indiscrets Light my Fire &amp;ndash; Strawberry Bubblegum.&lt;/p&gt;
@@ -148580,7 +148580,7 @@
         <picture>https://sexopt.com.ua/content/images/41/so9351-41866448778563.jpg</picture>
         <vendor>D&amp;A</vendor>
         <article>SO9351</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Боді D&amp;A L (SO9351)</name_ua>
         <name>Боді D&amp;A L (SO9351)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Зверніть увагу на цю приголомшливу білизну від українського бренду. Рекомендуємо купити сітчасте боді з пір&amp;rsquo;ям D&amp;amp;A &amp;mdash; шикарне вбрання для інтимних побачень, епатажних вечірок та прогулянок у приємній компанії.&lt;/p&gt;
@@ -154986,7 +154986,7 @@
         <picture>https://sexopt.com.ua/content/images/8/so9828-38045601268889.jpg</picture>
         <vendor>Sensuva</vendor>
         <article>SO9828</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Олія для тіла Sensuva Sizzle Lips Pina Colada 59 мл (SO9828)</name_ua>
         <name>Олія для тіла Sensuva Sizzle Lips Pina Colada 59 мл (SO9828)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Пропонуємо купити зігрівальний масажний гель Sensuva Sizzle Lips &amp;mdash; абсолютно неймовірний засіб, щоб побалувати партнера! Зробіть йому розслаблювальний масаж, подуйте на гель, щоб партнер відчув збуджувальне тепло, і доведіть його до екстазу, злизуючи гель з хвильних ділянок тіла! Незвичайне смакове рішення без хімічного присмаку, відсутність цукру та глибоке тепло сподобаються найвибагливішим гурманам.&lt;/p&gt;
@@ -161080,7 +161080,7 @@
         <picture>https://sexopt.com.ua/content/images/5/sx0043-18461043931684.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX0043</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Комбінезон Noir Handmade F162 Powerwetlook overall leash two-way zipper L (SX0043)</name_ua>
         <name>Комбінезон Noir Handmade F162 Powerwetlook overall leash two-way zipper L (SX0043)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Хочете мати зухвало-сексуальний і шалено привабливий вигляд? Рекомендуємо купити комбінезон Noir Handmade F162 Powerwetlook overall with leash and two-way zipper. Він, наче друга шкіра, лягає по фігурі, вигідно підкреслюючи всі спокусливі вигини. &amp;laquo;Мокрий&amp;raquo; вигляд додає вау-ефекту. Придивіться ─ і крізь м&amp;#39;яку тканину ви побачите навіть ореоли та соски. Одягти цей комбінезон просто ─ на спинці є довга застібка-блискавка. Ще одна коротка подвійна блискавка розташована на промежині. У запалі бажання її можна швидко розстібнути спереду назад або ззаду наперед, відкриваючи доступ до найніжніших місць без знімання самого комбінезона. Комір-стійка виробу прикрашений великим металевим кільцем, до якого можна пристебнути цікаві аксесуари, зокрема для БДСМ-практик. У наборі до комбінезона вже є прикрашений стразами м&amp;#39;який повідець з екошкіри.&lt;/p&gt;
@@ -166322,7 +166322,7 @@
         <picture>https://sexopt.com.ua/content/images/44/sx0113-33644133968782.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX0113</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Штани Noir Handmade H062 Hooded Shirt XXL (SX0113)</name_ua>
         <name>Штани Noir Handmade H062 Hooded Shirt XXL (SX0113)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Ця річ вирізнятиме вас у будь-якій компанії та викличе захоплення в очах вашої коханої. Рекомендуємо купити чоловічу безрукавку з капюшоном Noir Handmade H062 Hooded Shirt. Еластична &amp;laquo;мокра&amp;raquo; тканина ефектно облягає тіло, промальовуючи всі м&amp;#39;язи. Руки &amp;mdash; дуже приваблива частина чоловічого тіла &amp;mdash; залишаються відкритими від плеча до зап&amp;#39;ястя. Це шикарна можливість покрасуватися рельєфними м&amp;#39;язами. Застібка-блискавка спереду для зручності відкривається в обидва боки: зверху вниз і знизу вгору. Текстильний капюшон має стильний вигляд і відмінно доповнює жилет. Одягніть його і ви побачите, як змінюється ваш образ &amp;mdash; від просто зухвалого до загадково готичного.&amp;nbsp;&lt;/p&gt;
@@ -169503,7 +169503,7 @@
         <param name="Країна-виробник товару">Польща</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SX0194" available="true">
+      <offer id="SX0194" available="false">
         <price>4039</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -169514,7 +169514,7 @@
         <picture>https://sexopt.com.ua/content/images/16/sx0194-52409852139560.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX0194</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Комбінезон Noir Handmade F293 Powerwetlook catsuit front zipper 3XL (SX0194)</name_ua>
         <name>Комбінезон Noir Handmade F293 Powerwetlook catsuit front zipper 3XL (SX0194)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Шукаєте ефектне вбрання для незвичайного побачення або фетиш-вечірки? Рекомендуємо купити комбінезон з мокрим ефектом Noir Handmade F293 Powerwetlook catsuit with front zipper &amp;mdash; неймовірний і дуже сексуальний. Зверніть увагу на комір-стійку. Ця частина комбінезона, а також довгі рукави й штанини свідчать про досить закритий фасон, але це зовсім не так. Довга застібка-блискавка від коміра до попки з потрійним бігунком створена, щоб оголювати, володіти й божеволіти від пристрасті. Еластична тканина з мокрим ефектом ідеально сяде по фігурі, виділивши всі спокусливі форми. Короткі блискавки на довгих рукавах призначені для зручності надягання й невеликої зміни образу.&amp;nbsp;&lt;/p&gt;
@@ -172187,7 +172187,7 @@
         <picture>https://sexopt.com.ua/content/images/24/sx0226-61946112518382.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX0226</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Комбінезон Noir Handmade F298 Libido M (SX0226)</name_ua>
         <name>Комбінезон Noir Handmade F298 Libido M (SX0226)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Одяг із тканини з мокрим ефектом &amp;mdash; ідеальний вибір для вечірок, косплею і, звісно, палких любовних побачень. Пропонуємо вам купити комбінезон Noir Handmade F298 Libido, у якому кожна деталь привертає увагу. Тут зібрано справжнє комбо акцентів!&lt;/p&gt;
@@ -176615,7 +176615,7 @@
         <picture>https://sexopt.com.ua/content/images/38/sx0321-97411633158656.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX0321</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Боді Noir Handmade F314 Ego S Чорний (SX0321)</name_ua>
         <name>Боді Noir Handmade F314 Ego S Чорний (SX0321)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Створити кілька еротичних образів з однієї речі &amp;mdash; це реально! Пропонуємо вам купити боді Noir Handmade F314 Ego з тонкої чорної сітки з візерунком у вигляді оксамитових квітів.&lt;/p&gt;
@@ -180702,7 +180702,7 @@
         <picture>https://sexopt.com.ua/content/images/1/sx0366-70376024686481.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX0366</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Боді Noir Handmade F322 Paparazzi XL Прозорий (SX0366)</name_ua>
         <name>Боді Noir Handmade F322 Paparazzi XL Прозорий (SX0366)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Пропонуємо придбати боді Noir Handmade F322 Paparazzi з чорної прозорої сітки &amp;mdash; таке вбрання збуджує набагато сильніше, ніж просто оголене тіло. Козир цієї моделі &amp;mdash; удавана простота фасону. Верх у вигляді декольтованої маєчки на широких бретелях демонструє більшу частину грудей, спокусливо прикриваючи соски. Ззаду боді прикрашає ще глибший виріз &amp;mdash; до середини спини. Екстрависокі вирізи для ніг доходять до лінії талії: ця особливість видовжує ноги й підкреслює лінію стегон, перетворюючи вас на супермодель. Низ у вигляді стрінгів зухвало відкриває сідниці. Таким чином, незважаючи на невелику присутність на тілі, боді Noir Handmade F322 Paparazzi візуально моделює фігуру, додаючи її стрункості та привабливості.&lt;/p&gt;
@@ -182379,7 +182379,7 @@
         <picture>https://sexopt.com.ua/content/images/16/sx0383-18195561582001.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX0383</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Шорти Noir Handmade F325 Glam L Чорний (SX0383)</name_ua>
         <name>Шорти Noir Handmade F325 Glam L Чорний (SX0383)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Подобаються еротичні образи з панчохами, але не знаєте, чим урізноманітнити звичні ажурні пояси? Радимо вам купити шортики Noir Handmade F325 Glam зі зручними панчішними кріпленнями. Ця модель привертає увагу своїм блиском і незвичайною комбінованою текстурою. Крій імітує пояс для панчіх із глянцевого ПВХ, одягнений поверх міні-шортів з тканини з мокрим ефектом. Насправді ж ці деталі зшиті між собою в одне ціле.&lt;/p&gt;
@@ -189618,7 +189618,7 @@
         <picture>https://sexopt.com.ua/content/images/3/sx0598-34586212723130.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX0598</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Боді Obsessive Alissium crotchless teddy M/L (SX0598)</name_ua>
         <name>Боді Obsessive Alissium crotchless teddy M/L (SX0598)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Білизна, яка на перший погляд здається невинною, може таїти в собі збуджувальні секрети! Рекомендуємо вам купити боді Obsessive Alissium crotchless teddy з відкритим доступом до промежини. Ця модель поєднує два приємні на дотик матеріали: основа виконана із шовковистої дрібної сіточки, а чашки ліфа &amp;mdash; з м&amp;rsquo;якого мережива з трикутним малюнком. Дві широкі мереживні смуги злегка прикривають соски та діагонально лягають на живіт, з&amp;rsquo;єднуючись у зоні пупка.&lt;/p&gt;
@@ -191684,7 +191684,7 @@
         <param name="Матеріал">Силікон, Метал, Тканина</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SX0622" available="true">
+      <offer id="SX0622" available="false">
         <price>639</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -191694,7 +191694,7 @@
         <picture>https://sexopt.com.ua/content/images/33/sx0622-75677873278844.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX0622</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Трусики Obsessive Novenes crotchless thong XS/S (SX0622)</name_ua>
         <name>Трусики Obsessive Novenes crotchless thong XS/S (SX0622)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Чуттєві пестощі, не знімаючи білизни? Для цього вам варто купити трусики-стрінги Obsessive Novenes crotchless thong з доступом. Їхній головний сюрприз &amp;mdash; виріз у промежині, оздоблений чорним кантом.&lt;/p&gt;
@@ -195053,7 +195053,7 @@
         <param name="Кількість в упаковці">1</param>
         <param name="Країна реєстрації бренда">США</param>
       </offer>
-      <offer id="SX0746" available="true">
+      <offer id="SX0746" available="false">
         <price>19999</price>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -195062,7 +195062,7 @@
         <picture>https://sexopt.com.ua/content/images/12/sx0746-88348508010767.jpg</picture>
         <vendor>ONE</vendor>
         <article>SX0746</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Класичні ONE Fun Mix (SX0746)</name_ua>
         <name>Класичні ONE Fun Mix (SX0746)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Експерименти та захищений секс &amp;mdash; ці поняття чудово поєднуються! Пропонуємо вам переконатися в цьому та купити набір презервативів ONE Fun Mix. Це величезний запас для любителів тактильних новинок: у комплекті є 500 виробів із 6 колекцій-бестселерів бренду. Тут ви знайдете презервативи з різними типами рельєфу, з додатковою змазкою, ультратонкі та світні.&lt;/p&gt;
@@ -196809,7 +196809,7 @@
         <param name="Кількість в упаковці">1</param>
         <param name="Країна реєстрації бренда">США</param>
       </offer>
-      <offer id="SX0765" available="true">
+      <offer id="SX0765" available="false">
         <price>49</price>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -196817,7 +196817,7 @@
         <picture>https://sexopt.com.ua/content/images/31/sx0765-82382568179581.jpg</picture>
         <vendor>ONE</vendor>
         <article>SX0765</article>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Презервативи ONE Color Sensations adrenaline rush Синій (SX0765)</name_ua>
         <name>Презервативи ONE Color Sensations adrenaline rush Синій (SX0765)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Хочете розслабитися після напруженого дня і повністю віддатися тілесним втіхам? Пропонуємо купити презерватив ONE Color Sensations ONE adrenaline rush &amp;mdash; його приємний синій колір допоможе вам налаштуватися на потрібну хвилю. Суперм&amp;rsquo;який гладенький латекс дбайливо огорне пеніс: у такому захисті всі відчуття передаватимуться максимально природно. Додатковий комфорт забезпечує шар силіконового лубриканту на поверхні &amp;mdash; для довготривалого, бездоганно гладенького ковзання.&lt;/p&gt;
@@ -197327,7 +197327,7 @@
         <picture>https://sexopt.com.ua/content/images/35/sx0769-14101760337129.jpg</picture>
         <vendor>ONE</vendor>
         <article>SX0769</article>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <name_ua>Презервативи ONE Color Sensations Struck by (SX0769)</name_ua>
         <name>Презервативи ONE Color Sensations Struck by (SX0769)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Любите продумувати романтичну атмосферу до дрібниць? Рекомендуємо купити презерватив ONE Color Sensations Struck by ONE &amp;mdash; його ніжний лавандовий відтінок не тільки тішить око, а й розслабляє, налаштовуючи коханців на чуттєві пестощі. Суперм&amp;rsquo;який латекс і додаткова силіконова змазка на поверхні зроблять близькість ще більш ніжною.&lt;/p&gt;
@@ -204468,7 +204468,7 @@
         <picture>https://sexopt.com.ua/content/images/25/sx1052-36197917083674.jpg</picture>
         <vendor>Leg Avenue</vendor>
         <article>SX1052</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Колготки Leg Avenue Crotchless Net Tights Heart Backseam One Size Червоний (SX1052)</name_ua>
         <name>Колготки Leg Avenue Crotchless Net Tights Heart Backseam One Size Червоний (SX1052)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Іноді секс занадто гарний для того, щоб витрачати час на роздягання! Для таких випадків рекомендуємо купити стрип-колготки Leg Avenue Crotchless Net Tights with Heart Backseam &amp;mdash; модель з інтригою, яка стане для партнера розкішним еротичним сюрпризом. Особливість цих сітчастих колготок &amp;mdash; відкритий доступ до інтимної зони та пікантний виріз на попці з імітацією шнурівки.&lt;/p&gt;
@@ -208946,7 +208946,7 @@
         <picture>https://sexopt.com.ua/content/images/3/sx1159-96928803545593.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX1159</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Комплект Obsessive Ms Merrilo 2-pcs XS/S (SX1159)</name_ua>
         <name>Комплект Obsessive Ms Merrilo 2-pcs XS/S (SX1159)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Плануєте новорічні свята з інтимним колоритом для себе та коханого? Рекомендуємо купити комплект Obsessive Ms Merrilo 2-pcs set &amp;mdash; дуже зручний, яскравий і водночас дуже сексуальний. Набір складається з бюстгальтера з трикутними м&amp;rsquo;якими чашками й низьких стрінгів із відкритою промежиною. Ліф та трусики виконані з непрозорої еластичної тканини зі &amp;laquo;святковим&amp;raquo; малюнком &amp;mdash; у червоно-зелену клітинку з дрібними сніжинками. Оздоблення яскраво-червоною тасьмою надає комплекту ще більш ефектного вигляду.&lt;/p&gt;
@@ -210394,7 +210394,7 @@
         <param name="Матеріал">Силікон, Тканина</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SX1177" available="true">
+      <offer id="SX1177" available="false">
         <price>639</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -210404,7 +210404,7 @@
         <picture>https://sexopt.com.ua/content/images/39/sx1177-73812282057127.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX1177</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Панчохи Obsessive Nutris stockings XL/2XL Чорний (SX1177)</name_ua>
         <name>Панчохи Obsessive Nutris stockings XL/2XL Чорний (SX1177)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Шукаєте універсальний аксесуар, який доповнить повсякденний, вечірній та еротичний гардероб? Пропонуємо купити панчохи Obsessive Nutris stockings, які поєднують у собі зухвалу еротичність та елегантну жіночність. Ця пара виготовлена ​​з високоякісного панчішного матеріалу, який м&amp;rsquo;яко огорне ноги й не дасть їм спітніти. Верхня резинка з м&amp;rsquo;якого мережива з малюнком із листя контрастує з основним полотном та створює ілюзію, що на ноги одягнені тільки мереживні підв&amp;rsquo;язки.&lt;/p&gt;
@@ -211797,14 +211797,14 @@
         <param name="Основа мастила">Силіконова</param>
         <param name="Країна реєстрації бренда">Швеція</param>
       </offer>
-      <offer id="SX1295" available="true">
+      <offer id="SX1295" available="false">
         <price>999</price>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
         <picture>https://sexopt.com.ua/content/images/36/sx1295-60024150959725.jpg</picture>
         <vendor>Lelo</vendor>
         <article>SX1295</article>
-        <stock_quantity>7</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Збільшеного розміру Lelo HEX Condoms Respect XL Pack (SX1295)</name_ua>
         <name>Збільшеного розміру Lelo HEX Condoms Respect XL Pack (SX1295)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Великі презервативи для великого задоволення! Пропонуємо купити презервативи LELO HEX Condoms Respect XL, виконані в збільшеному розмірі. Неймовірно міцні завдяки унікальній технології LELO HEX, вони практично не відчуваються під час близькості. Гексагональна структура &amp;mdash; ​​350 найтонших шестикутників замість абсолютної гладкості &amp;mdash; забезпечує ідеальне облягання пеніса та додатковий захист, а дуже тонкий латекс (0,045 мм) не заважає природній насолоді. Розмір збільшено на 10&amp;thinsp;% щодо LELO HEX Condoms Original. У пакованні 12 шт.&lt;/p&gt;
@@ -214206,7 +214206,7 @@
         <param name="Форма випуску">Гель</param>
         <param name="Країна реєстрації бренду">Бразилія-Португалія</param>
       </offer>
-      <offer id="SX1510" available="true">
+      <offer id="SX1510" available="false">
         <price>879</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
@@ -214216,7 +214216,7 @@
         <picture>https://sexopt.com.ua/content/images/3/sx1510-63194558334550.jpg</picture>
         <vendor>Orgie</vendor>
         <article>SX1510</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Лубрикант Orgie Lube Tube Anal Sensitive 100 мл (SX1510)</name_ua>
         <name>Лубрикант Orgie Lube Tube Anal Sensitive 100 мл (SX1510)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Прагнете абсолютного комфорту під час анального сексу? Рекомендуємо вам купити анальну змазку Orgie Lube Tube Anal Sensitive з унікальним гібридним складом. Цей продукт поєднує в собі універсальність водної основи та гладеньке ковзання, яке забезпечують компоненти, що імітують ефект силікону. Така формула значно розширює ваші сексуальні можливості: до інтиму можна долучити сексуальні іграшки.&lt;/p&gt;
@@ -220004,7 +220004,7 @@
         <picture>https://sexopt.com.ua/content/images/24/sx1997-50849039930424.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX1997</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Комбінезон Noir Handmade F342 Powerwetlook lace overall M M (SX1997)</name_ua>
         <name>Комбінезон Noir Handmade F342 Powerwetlook lace overall M M (SX1997)</name>
         <description>Жіночий комбінезон Noir Handmade — розмір M.</description>
@@ -220373,7 +220373,7 @@
         <param name="Розмір">2XL</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SX2019" available="true">
+      <offer id="SX2019" available="false">
         <price>3669</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -220388,7 +220388,7 @@
         <picture>https://sexopt.com.ua/content/images/46/sx2019-74999341923048.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX2019</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Корсет Noir Handmade F334 Powerwetlook corset 3XL (SX2019)</name_ua>
         <name>Корсет Noir Handmade F334 Powerwetlook corset 3XL (SX2019)</name>
         <description>Жіночий корсет Noir Handmade — розмір 3XL.</description>
@@ -220566,7 +220566,7 @@
         <param name="Розмір">L</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SX2030" available="true">
+      <offer id="SX2030" available="false">
         <price>3769</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -220582,7 +220582,7 @@
         <picture>https://sexopt.com.ua/content/images/13/sx2030-43128236756782.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX2030</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Легінси Noir Handmade F332 Powewetlook pants M M (SX2030)</name_ua>
         <name>Легінси Noir Handmade F332 Powewetlook pants M M (SX2030)</name>
         <description>Жіночі легінси Noir Handmade — розмір M.</description>
@@ -220748,7 +220748,7 @@
         <picture>https://sexopt.com.ua/content/images/22/sx2037-13903940113391.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX2037</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Плаття Noir Handmade F330 Powerwetlook mini dress S S (SX2037)</name_ua>
         <name>Плаття Noir Handmade F330 Powerwetlook mini dress S S (SX2037)</name>
         <description>Жіноче плаття Noir Handmade — розмір S.</description>
@@ -221036,7 +221036,7 @@
         <picture>https://sexopt.com.ua/content/images/34/sx2049-25088759946444.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX2049</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Плаття Noir Handmade F337 Powerwetlook midi dress S S (SX2049)</name_ua>
         <name>Плаття Noir Handmade F337 Powerwetlook midi dress S S (SX2049)</name>
         <description>Жіноче плаття Noir Handmade — розмір S.</description>
@@ -221270,7 +221270,7 @@
         <picture>https://sexopt.com.ua/content/images/12/sx2077-47949056929942.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX2077</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Плаття Noir Handmade F344 Powerwetlook dress garter L L (SX2077)</name_ua>
         <name>Плаття Noir Handmade F344 Powerwetlook dress garter L L (SX2077)</name>
         <description>Жіноче плаття Noir Handmade — розмір L.</description>
@@ -222161,14 +222161,14 @@
         <param name="Країна виробник">Іспанія</param>
         <param name="Країна реєстрації бренду">Іспанія</param>
       </offer>
-      <offer id="SX2189" available="false">
+      <offer id="SX2189" available="true">
         <price>29</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
         <picture>https://sexopt.com.ua/content/images/36/sx2189-48137487915845.jpg</picture>
         <vendor>Bijoux Indiscrets</vendor>
         <article>SX2189</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <name_ua>Лубрикант Bijoux Indiscrets Sex au Naturel 2 мл (SX2189)</name_ua>
         <name>Лубрикант Bijoux Indiscrets Sex au Naturel 2 мл (SX2189)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Якісний лубрикант не тільки робить секс більш комфортним, але й доглядає за ніжною шкірою інтимної зони. Купуйте пробник лубриканта на водній основі Bijoux Indiscrets &amp;ndash; Sex au Nature, він збільшує кількість природної змазки, зберігає нормальний рівень pH та посилює ковзання. Лубрикант ідеально поєднується із секс-іграшками, підходить для сольних ігор і живить шкіру, роблячи її ніжною та оберігає від травм під час тертя.&lt;/p&gt;
@@ -222945,7 +222945,7 @@
         <picture>https://sexopt.com.ua/content/images/50/sx2372-63510153520341.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SX2372</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Боді Art of Sex Josephine M M Чорний (SX2372)</name_ua>
         <name>Боді Art of Sex Josephine M M Чорний (SX2372)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Спокусливе боді в новому форматі Art of Sex - Josephine - саме те, що вам потрібно! Боді виготовлене з високоякісного лакованого вінілу та ідеально підкреслює всі принади жіночого тіла. Відверте боді комфортне під час носіння та неймовірно гладеньке і приємне на дотик. Боді прикрашене пікантною шнурівкою по всій довжині виробу, що робить її ще більш сексуальною та відвертішою.&lt;/p&gt;
@@ -227729,7 +227729,7 @@
         <param name="Матеріал">Нейлон</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SX2607" available="false">
+      <offer id="SX2607" available="true">
         <price>279</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -227738,7 +227738,7 @@
         <picture>https://sexopt.com.ua/content/images/21/sx2607-20496966039127.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SX2607</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Victoria Білий (SX2607)</name_ua>
         <name>Трусики Fashion Secret Victoria Білий (SX2607)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Купіть трусики з відкритим доступом Fashion Secret Victoria &amp;mdash; вони стануть справжнім відкриттям для вашої колекції білизни. Елегантні, з гладеньким і мінімалістичним дизайном, вони ідеально поєднують стиль і комфорт. Практичність тут на першому місці: не потрібно витрачати час на зайві рухи &amp;mdash; трусики залишаються на місці навіть у найпристрасніші моменти.&lt;/p&gt;
@@ -227818,7 +227818,7 @@
         <picture>https://sexopt.com.ua/content/images/23/sx2609-98131250174426.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SX2609</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Трусики Fashion Secret Ambre Чорний (SX2609)</name_ua>
         <name>Трусики Fashion Secret Ambre Чорний (SX2609)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Купіть трусики з відкритим доступом Fashion Secret Ambre &amp;mdash; вони стануть ідеальним доповненням для романтичних вечорів та грайливого настрою. Вишукане поєднання тонкого мережива та прозорої сітки елегантно облягає тіло, підкреслюючи всі вигини, а витончений дизайн із декоративними квітковими елементами спереду та ззаду додає образу ніжності та шарму. Конструкція з відкритим доступом надає моделі сміливості, перетворюючи звичайну білизну на справжній предмет притягання. Кожна деталь продумана, щоб ви відчували себе впевнено, жіночно та по-справжньому привабливою.&lt;/p&gt;
@@ -227889,7 +227889,7 @@
         <param name="Матеріал">Поліамід</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SX2611" available="false">
+      <offer id="SX2611" available="true">
         <price>279</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -227898,7 +227898,7 @@
         <picture>https://sexopt.com.ua/content/images/25/sx2611-65789121511703.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SX2611</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Ambre Червоний (SX2611)</name_ua>
         <name>Трусики Fashion Secret Ambre Червоний (SX2611)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Купіть трусики з відкритим доступом Fashion Secret Ambre &amp;mdash; вони стануть ідеальним доповненням для романтичних вечорів та грайливого настрою. Вишукане поєднання тонкого мережива та прозорої сітки елегантно облягає тіло, підкреслюючи всі вигини, а витончений дизайн із декоративними квітковими елементами спереду та ззаду додає образу ніжності та шарму. Конструкція з відкритим доступом надає моделі сміливості, перетворюючи звичайну білизну на справжній предмет притягання. Кожна деталь продумана, щоб ви відчували себе впевнено, жіночно та по-справжньому привабливою.&lt;/p&gt;
@@ -228121,7 +228121,7 @@
         <param name="Матеріал">Мереживо</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SX2615" available="false">
+      <offer id="SX2615" available="true">
         <price>349</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -228130,7 +228130,7 @@
         <picture>https://sexopt.com.ua/content/images/29/sx2615-94029624140711.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SX2615</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Zoe Чорний (SX2615)</name_ua>
         <name>Трусики Fashion Secret Zoe Чорний (SX2615)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Мереживні трусики з доступом Fashion Secret Zoe &amp;mdash; ідеальний вибір для тих, хто хоче поєднувати комфорт, спокусу й зухвалу жіночність. Кожна деталь створена, щоб підкреслювати вашу індивідуальність. Легке мереживо й тонкі резиночки мають не просто гарний вигляд &amp;mdash; вони створюють відчуття невагомості та свободи.&lt;/p&gt;
@@ -228261,7 +228261,7 @@
         <param name="Матеріал">Мереживо</param>
         <param name="Країна реєстрації бренду">Франція</param>
       </offer>
-      <offer id="SX2617" available="false">
+      <offer id="SX2617" available="true">
         <price>349</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -228270,7 +228270,7 @@
         <picture>https://sexopt.com.ua/content/images/31/sx2617-43715678976278.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SX2617</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Zoe Червоний (SX2617)</name_ua>
         <name>Трусики Fashion Secret Zoe Червоний (SX2617)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Мереживні трусики з доступом Fashion Secret Zoe &amp;mdash; ідеальний вибір для тих, хто хоче поєднувати комфорт, спокусу й зухвалу жіночність. Кожна деталь створена, щоб підкреслювати вашу індивідуальність. Легке мереживо й тонкі резиночки мають не просто гарний вигляд &amp;mdash; вони створюють відчуття невагомості та свободи.&lt;/p&gt;
@@ -228539,7 +228539,7 @@
         <picture>https://sexopt.com.ua/content/images/36/sx2622-39119233974826.jpg</picture>
         <vendor>Fashion Secret</vendor>
         <article>SX2622</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Fashion Secret Cindy Білий (SX2622)</name_ua>
         <name>Трусики Fashion Secret Cindy Білий (SX2622)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Пропонуємо купити трусики з відкритим доступом Fashion Secret Cindy &amp;mdash; білизну, яка робить образ неймовірно сексуальним і зухвалим. Вони виготовлені з м&amp;rsquo;якого, приємного до тіла матеріалу, ідеально тягнуться та дихають, підкреслюють лінії стегон і витончено закривають сідниці. Тонке мереживо та яскравий дизайн створюють особливо пікантний вигляд, а сміливі вирізи в інтимній зоні дають змогу бути готовою до пристрасті миттєво, без зайвих рухів.&lt;/p&gt;
@@ -229430,7 +229430,7 @@
         <picture>https://sexopt.com.ua/content/images/1/sx2720-97032963743195.jpg</picture>
         <vendor>Satisfyer</vendor>
         <article>SX2720</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Лубрикант Satisfyer Juicy Lubricant Breezy Berry water based 300 мл (SX2720)</name_ua>
         <name>Лубрикант Satisfyer Juicy Lubricant Breezy Berry water based 300 мл (SX2720)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Лубрикант на водній основі з ароматом чорниці для ніжного ковзання в інтимній зоні. Підходить для латексних презервативів. Перед використанням обов&amp;#39;язково перевірте сумісність матеріалу з іграшками.&lt;/p&gt;
@@ -229698,7 +229698,7 @@
         <picture>https://sexopt.com.ua/content/images/9/sx2728-41541423674257.jpg</picture>
         <vendor>Satisfyer</vendor>
         <article>SX2728</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Лубрикант Satisfyer Juicy Lubricant Cheeky Cherry water based 300 мл (SX2728)</name_ua>
         <name>Лубрикант Satisfyer Juicy Lubricant Cheeky Cherry water based 300 мл (SX2728)</name>
         <description>&lt;p style=&quot;text-align: justify;&quot;&gt;Лубрикант на водній основі з ароматом вишні, що полегшує введення та підтримує комфорт під час близькості. Підходить для латексних презервативів. Перед використанням обов&amp;#39;язково перевірте сумісність матеріалу з іграшками.&lt;/p&gt;
@@ -230829,7 +230829,7 @@
         <param name="Країна виробник">США</param>
         <param name="Країна реєстрації бренду">США</param>
       </offer>
-      <offer id="SX2877" available="true">
+      <offer id="SX2877" available="false">
         <price>629</price>
         <currencyId>UAH</currencyId>
         <categoryId>2</categoryId>
@@ -230837,7 +230837,7 @@
         <picture>https://sexopt.com.ua/content/images/2/sx2877-33774739163973.jpg</picture>
         <vendor>Sensuva</vendor>
         <article>SX2877</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Лубрикант Sensuva Heat Wave Warming 57 мл (SX2877)</name_ua>
         <name>Лубрикант Sensuva Heat Wave Warming 57 мл (SX2877)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Розігрівальний ефект працює протилежно до охолоджувального й створює відчуття тепла, яке підсилюється від руху. Лубрикант Sensuva Heat Wave об&#x27;ємом 57 мл виготовлений без гліцерину, що знижує ризик подразнення. Такий засіб особливо доречний прохолодного вечора або як контраст до звичного. Невеликий флакон дозволяє спробувати ефект без витрат на повний об&#x27;єм. Перевірте реакцію шкіри перед регулярним використанням. Замовляйте та додайте вечору тепла.&lt;/p&gt;</description>
@@ -232107,7 +232107,7 @@
         <picture>https://sexopt.com.ua/content/images/18/sx2940-22118501187416.jpg</picture>
         <vendor>Passion</vendor>
         <article>SX2940</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Боді Passion SENSIE S S Чорний (SX2940)</name_ua>
         <name>Боді Passion SENSIE S S Чорний (SX2940)</name>
         <description>Жіноче боді Passion — чорний колір, розмір S.</description>
@@ -234807,7 +234807,7 @@
         <picture>https://sexopt.com.ua/content/images/10/sx3045-68327315883753.jpg</picture>
         <vendor>Lelo</vendor>
         <article>SX3045</article>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Презервативи Lelo HEX Condoms Organic Pack (SX3045)</name_ua>
         <name>Презервативи Lelo HEX Condoms Organic Pack (SX3045)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Якщо вам потрібні по-справжньому міцні презервативи, які забезпечують максимально природні відчуття, то рекомендуємо купити презервативи LELO HEX Condoms Organic. Революційна знахідка розробників LELO &amp;mdash; унікальна гексагональна текстура, яка одночасно забезпечує максимальну міцність та чутливість. Крім того, така текстура, схожа на стільники, дає змогу кондому ідеально облягати пеніс. Цей презерватив практично неможливо порвати, він чудово тягнеться та особливо ніжний на дотик. Товщина презерватива 0,045 мм, розмір універсальний, у пакованні 36 шт.&lt;/p&gt;
@@ -236203,7 +236203,7 @@
         <picture>https://sexopt.com.ua/content/images/3/sx3207-70740535554863.jpg</picture>
         <vendor>Creamy</vendor>
         <article>SX3207</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Лубрикант Creamy 250 мл (SX3207)</name_ua>
         <name>Лубрикант Creamy 250 мл (SX3207)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Максимальна реалістичність, максимально природні відчуття та максимально слизька текстура! Пропонуємо купити лубрикант, що імітує сперму Creamy Glide на водній основі. Його перлинно-білий відтінок ідеально імітує вигляд сперми, а густа шовковиста текстура забезпечує приємне та легке ковзання. Ідеальний варіант для спеціальних дилдо з еякуляцією. Підходить для вагінального та анального використання, сумісний з іграшками. Лубрикант на 95&amp;thinsp;% складається із натуральних інгредієнтів, веган-френдлі.&lt;/p&gt;
@@ -237651,7 +237651,7 @@
         <param name="Кількість в упаковці">1</param>
         <param name="Країна реєстрації бренда">Німеччина</param>
       </offer>
-      <offer id="SX3273" available="true">
+      <offer id="SX3273" available="false">
         <price>29</price>
         <currencyId>UAH</currencyId>
         <categoryId>4</categoryId>
@@ -237662,7 +237662,7 @@
         <picture>https://sexopt.com.ua/content/images/35/sx3273-36991123188980.jpg</picture>
         <vendor>Satisfyer</vendor>
         <article>SX3273</article>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Презервативи Satisfyer Premium Condoms (SX3273)</name_ua>
         <name>Презервативи Satisfyer Premium Condoms (SX3273)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Якщо вам потрібні якісні презервативи, які прилягають як друга шкіра, пропонуємо купити презерватив Satisfyer Premium Condoms. Безпечні, приємні на дотик, ці презервативи повністю зберігають яскраві відчуття під час близькості. Виготовлені із натурального латексу. Презервативи покриті змазкою на водній основі, тому ідеально підходять і для використання з іграшками Satisfyer, зокрема силіконовими. Ширина презерватива: 53 мм.&lt;/p&gt;
@@ -237935,7 +237935,7 @@
         <picture>https://sexopt.com.ua/content/images/38/sx3276-54889527199752.jpg</picture>
         <vendor>Satisfyer</vendor>
         <article>SX3276</article>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>13</stock_quantity>
         <name_ua>Презервативи Satisfyer Premium Condoms (SX3276)</name_ua>
         <name>Презервативи Satisfyer Premium Condoms (SX3276)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Якщо вам потрібні якісні презервативи, які прилягають як друга шкіра, пропонуємо купити презерватив Satisfyer Premium Condoms. Безпечні, приємні на дотик, ці презервативи повністю зберігають яскраві відчуття під час близькості. Виготовлені із натурального латексу. Презервативи покриті змазкою на водній основі, тому ідеально підходять і для використання з іграшками Satisfyer, зокрема силіконовими. Ширина презерватива: 64 мм.&lt;/p&gt;
@@ -239407,7 +239407,7 @@
         <param name="Країна-виробник товару">Україна</param>
         <param name="Країна реєстрації бренду">Україна</param>
       </offer>
-      <offer id="SX3385" available="true">
+      <offer id="SX3385" available="false">
         <price>889</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -239417,7 +239417,7 @@
         <picture>https://sexopt.com.ua/content/images/40/51553115641370.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SX3385</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Панчохи Art of Sex Mistress M Чорний (SX3385)</name_ua>
         <name>Панчохи Art of Sex Mistress M Чорний (SX3385)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Ефектні вінілові панчохи створені для сміливих і виразних образів. Висока посадка візуально подовжує ноги та підкреслює силует, створюючи яскравий акцент у будь-якому комплекті.&lt;/p&gt;
@@ -240285,7 +240285,7 @@
         <param name="Країна-виробник товару">Україна</param>
         <param name="Країна реєстрації бренду">Україна</param>
       </offer>
-      <offer id="SX3421" available="false">
+      <offer id="SX3421" available="true">
         <price>889</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -240295,7 +240295,7 @@
         <picture>https://sexopt.com.ua/content/images/35/sx3421-26056299101202.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SX3421</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Панчохи Art of Sex Mistress L Червоний (SX3421)</name_ua>
         <name>Панчохи Art of Sex Mistress L Червоний (SX3421)</name>
         <description>&lt;p dir=&quot;ltr&quot; style=&quot;text-align: justify;&quot;&gt;Ефектні вінілові панчохи створені для сміливих і виразних образів. Висока посадка візуально подовжує ноги та підкреслює силует, створюючи яскравий акцент у будь-якому комплекті.&lt;/p&gt;
@@ -242436,7 +242436,7 @@
         <picture>https://sexopt.com.ua/content/images/50/sx3583-92713015313853.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX3583</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name_ua>Комплект Obsessive Euridia 2-pcs crotchless XS/S (SX3583)</name_ua>
         <name>Комплект Obsessive Euridia 2-pcs crotchless XS/S (SX3583)</name>
         <description>Комплект жіночої білизни Obsessive — розмір XS/S. Країна виробництва — Польща.</description>
@@ -242480,7 +242480,7 @@
         <picture>https://sexopt.com.ua/content/images/2/sx3585-80443919622321.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX3585</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Комплект Obsessive Euridia 2-pcs crotchless XL/2XL (SX3585)</name_ua>
         <name>Комплект Obsessive Euridia 2-pcs crotchless XL/2XL (SX3585)</name>
         <description>Комплект жіночої білизни Obsessive — розмір XL/2XL. Країна виробництва — Польща.</description>
@@ -242725,7 +242725,7 @@
         <param name="Країна-виробник товару">Польща</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SX3608" available="true">
+      <offer id="SX3608" available="false">
         <price>1899</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -242735,7 +242735,7 @@
         <picture>https://sexopt.com.ua/content/images/25/sx3608-82374299166048.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX3608</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Комплект Obsessive Matildea 2-pcs crotchless S/M (SX3608)</name_ua>
         <name>Комплект Obsessive Matildea 2-pcs crotchless S/M (SX3608)</name>
         <description>Комплект жіночої білизни Obsessive — розмір S/M. Країна виробництва — Польща.</description>
@@ -242845,7 +242845,7 @@
         <param name="Країна-виробник товару">Польща</param>
         <param name="Країна реєстрації бренду">Польща</param>
       </offer>
-      <offer id="SX3614" available="true">
+      <offer id="SX3614" available="false">
         <price>839</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -242855,7 +242855,7 @@
         <picture>https://sexopt.com.ua/content/images/31/sx3614-74784369115630.jpg</picture>
         <vendor>Obsessive</vendor>
         <article>SX3614</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Трусики Obsessive Matildea crotchless thong S/M (SX3614)</name_ua>
         <name>Трусики Obsessive Matildea crotchless thong S/M (SX3614)</name>
         <description>Жіночі трусики Obsessive — розмір S/M. Особливості моделі: трусики-стринги. Країна виробництва — Польща.</description>
@@ -244404,7 +244404,7 @@
         <picture>https://sexopt.com.ua/content/images/1/99467399561571.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SX3772</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name_ua>Рукавички Art of Sex Margo M Чорний (SX3772)</name_ua>
         <name>Рукавички Art of Sex Margo M Чорний (SX3772)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Ці вінілові мітенки &amp;mdash; чистий характер. Довгі, глянцеві, з відкритими пальцями &amp;mdash; вони візуально подовжують силует рук і додають образу хижої впевненості. Щільний вініл красиво облягає шкіру, створюючи ефект другої шкіри з дзеркальним блиском.&lt;/p&gt;
@@ -245239,7 +245239,7 @@
         <picture>https://sexopt.com.ua/content/images/33/68228236319958.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SX3821</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Трусики Art of Sex Isabell 2XL Червоний (SX3821)</name_ua>
         <name>Трусики Art of Sex Isabell 2XL Червоний (SX3821)</name>
         <description>&lt;p&gt;Мереживні трусики, які підкреслюють кожну лінію тіла та створюють привабливий, чуттєвий образ. М&amp;rsquo;яке мереживо ніжно огортає шкіру, додаючи легкості та спокусливої прозорості.&lt;/p&gt;
@@ -245791,7 +245791,7 @@
         <param name="Країна-виробник товару">Україна</param>
         <param name="Країна реєстрації бренду">Україна</param>
       </offer>
-      <offer id="SX3887" available="false">
+      <offer id="SX3887" available="true">
         <price>669</price>
         <currencyId>UAH</currencyId>
         <categoryId>6</categoryId>
@@ -245800,7 +245800,7 @@
         <picture>https://sexopt.com.ua/content/images/38/90243686168492.jpg</picture>
         <vendor>Art of Sex</vendor>
         <article>SX3887</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name_ua>Рукавички Art of Sex Margo L Чорний (SX3887)</name_ua>
         <name>Рукавички Art of Sex Margo L Чорний (SX3887)</name>
         <description>&lt;p dir=&quot;ltr&quot;&gt;Ці вінілові мітенки &amp;mdash; чистий характер. Довгі, глянцеві, з відкритими пальцями &amp;mdash; вони візуально подовжують силует рук і додають образу хижої впевненості. Щільний вініл красиво облягає шкіру, створюючи ефект другої шкіри з дзеркальним блиском.&lt;/p&gt;
@@ -249216,7 +249216,7 @@
         <picture>https://sexopt.com.ua/content/images/25/sx4201-62355653139851.jpg</picture>
         <vendor>Noir Handmade</vendor>
         <article>SX4201</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name_ua>Штани Noir Handmade H087 Rogue pants XXL (SX4201)</name_ua>
         <name>Штани Noir Handmade H087 Rogue pants XXL (SX4201)</name>
         <description>Виріб Noir Handmade — розмір XXL. Країна виробництва — Польща.</description>
