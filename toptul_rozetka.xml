@@ -6217,14 +6217,14 @@
         <param name="Вид" paramid="243838" valueid="3867828">Стандартні</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013891969" available="true">
+      <offer id="1013891969" available="false">
         <price>42180</price>
         <currencyId>UAH</currencyId>
         <categoryId>80</categoryId>
         <picture>https://images.prom.ua/1925158636_kompressor-100-l.jpg</picture>
         <vendor>Airkraft</vendor>
         <article>AK100-360M-220-ITALY</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Компресор 100 л 360 л/хв 220 В 2 2 кВт Airkraft (AK100-360M-220-ITALY)</name_ua>
         <name>Компресор 100 л 360 л/хв 220 В 2 2 кВт Airkraft (AK100-360M-220-ITALY)</name>
         <description>Компресор 100 л, 360 л/хв, 220 В, 2,2 кВт AIRKRAFT AK100-360M-220-ITALY. Компресор повітряний ремінний&amp;nbsp;AIRKRAFT AK100-360M-220-ITALY&amp;nbsp;— це ремінний професійний компресор, призначений для шиномонтажних і ремонтно-будівельних робіт, а також на дачі та в гаражі. Компресор виробляється в Італії.&amp;nbsp; Технічні особливості: чавунний поршневий блок; візуальний контроль тиску в ресивері та на вихід (манометри); регулювання тиску на виході; візуальний контроль оливи в компресорі (оглядове вікно); електромеханічний блок керування тиском у ресивері; запобіжний механічний клапан високого тиску; дренажний клапан для зливання конденсату; швидкознімний роз'єм під'єднання інструмента; зручний держак для переміщення компресора; змінний повітряний фільтр; колеса та упори в комплекті.</description>
@@ -14441,14 +14441,14 @@
         <param name="Розмір посадкового квадрата" paramid="229057" valueid="3481819">1/2</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013892936" available="false">
+      <offer id="1013892936" available="true">
         <price>446</price>
         <currencyId>UAH</currencyId>
         <categoryId>59</categoryId>
         <picture>https://images.prom.ua/1925062516_razvertka-reguliruemaya-ruchnaya.jpg</picture>
         <vendor>Без бренда</vendor>
         <article>РАЗВ1315В</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Розгортка регульована ручна 13 5-15 5 Вінниця Без бренда (РАЗВ1315В)</name_ua>
         <name>Розгортка регульована ручна 13 5-15 5 Вінниця Без бренда (РАЗВ1315В)</name>
         <description>Розгортка ручна регульована 13,5-15,5 мм (Вінниця)</description>
@@ -41120,14 +41120,14 @@ SQ</param>
         <param name="Бренд">Toptul</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013900047" available="false">
+      <offer id="1013900047" available="true">
         <price>1440</price>
         <currencyId>UAH</currencyId>
         <categoryId>31</categoryId>
         <picture>https://images.prom.ua/1906120123_domkrat-romb-vintovoj.jpg</picture>
         <vendor>TORIN</vendor>
         <article>T10152</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Домкрат ромб гвинтовий 1.5т 95-390 мм TORIN (T10152)</name_ua>
         <name>Домкрат ромб гвинтовий 1.5т 95-390 мм TORIN (T10152)</name>
         <description>Домкрат ромб гвинтовий посилений 1.5т 95-390 мм TORIN T10152. Особливості: Високоміцна сталева конструкція; Гвинтовий привод для забезпечення безпеки; Зручна та гнучка ручка спеціального дизайну; Защіпна головка для легкого кріплення й запобігання прослизанню; Велика база для підвищення стабільності; Конструкція перевантажувальної маржі для забезпечення безпечного використання.</description>
@@ -65509,14 +65509,14 @@ Torx
         <param name="Вид" paramid="243838" valueid="3867828">Стандартні</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013949250" available="false">
+      <offer id="1013949250" available="true">
         <price>2140</price>
         <currencyId>UAH</currencyId>
         <categoryId>117</categoryId>
         <picture>https://images.prom.ua/1923187856_golovka-dvenadtsatigrannaya-toptul.jpg</picture>
         <vendor>Toptul</vendor>
         <article>BAEB2470</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Головка дванадцятигранна 3/4" 70 мм Toptul (BAEB2470)</name_ua>
         <name>Головка дванадцятигранна 3/4" 70 мм Toptul (BAEB2470)</name>
         <description>Головка дванадцятигранна TOPTUL 3/4" 70 мм BAEB2470</description>
@@ -68544,7 +68544,7 @@ Torx
         <param name="Бренд">Toptul</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013949790" available="false">
+      <offer id="1013949790" available="true">
         <price>1090</price>
         <currencyId>UAH</currencyId>
         <categoryId>117</categoryId>
@@ -68552,7 +68552,7 @@ Torx
         <picture>https://images.prom.ua/7084503325_nabor-golovok-s.jpg</picture>
         <vendor>Стандарт</vendor>
         <article>ST-3827</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Набір головок із тріскачкою 3/8" 27 од. Стандарт (ST-3827)</name_ua>
         <name>Набір головок із тріскачкою 3/8" 27 од. Стандарт (ST-3827)</name>
         <description>Набір інструментів торцевих головок з тріскачкою, подовжувач 27 ел. 3/8&amp;quot; STANDART ST-3827 Кожен інструмент у наборі має визначене місце, що полегшує організацію та швидке знаходження потрібного елемента. Завдяки цьому легко помітити, чи якогось інструмента не вистачає. Інструменти виготовлені з високоякісної хромово-ванадієвої сталі (CR-V), що забезпечує їхню довговічність і стійкість до пошкоджень. Сатинове покриття, окрім естетичного вигляду, забезпечує зручність використання та стійкість до стирання. Корпус комплекту з міцного ударостійкого пластику та надійні засувки захищають інструменти під час транспортування. Додатково двокомпонентні рукоятки з антиковзкими вставками гарантують комфорт і безпеку роботи. Характеристика: Призначення: для автомобіля, для ремонту Розміри: 315&amp;times;235&amp;times;360 мм Вага: 12 кг Упаковка: пластиковий кейс Кількість одиниць: 27 шт. Профіль приєднання: 3/8&amp;quot; Комплектація: Головка торцева 6-гранна 3/8&amp;quot;: 6-22, 24 мм Подовжувач 3/8&amp;quot;: 50, 75, 150 мм Свічкова головка 3/8&amp;quot;: 16, 21 мм Кардан 3/8&amp;quot; Тріскачка 3/8&amp;quot; Адаптер з отвором 3/8&amp;quot; Набір відповідає міжнародним стандартам якості, що підтверджується наявними сертифікатами. Це надійне та універсальне рішення для кожного, хто цінує професіоналізм і якість виконання. STANDART &amp;mdash; це марка ручного інструменту та монтажного обладнання, що виробляється в країнах Східної та Південної Азії з 2011 року. Набір інструментів STANDART стане вашим незамінним помічником на багато років. &amp;nbsp;</description>
@@ -78112,14 +78112,14 @@ Torx
         <param name="Робочий розмір" paramid="229027" valueid="3668196, 3668201">24, 27</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
-      <offer id="1013951194" available="true">
+      <offer id="1013951194" available="false">
         <price>40930</price>
         <currencyId>UAH</currencyId>
         <categoryId>80</categoryId>
         <picture>https://images.prom.ua/1925158636_kompressor-remennoj-100l.jpg</picture>
         <vendor>Airkraft</vendor>
         <article>AK100-360T-380-ITALY</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Компресор ремінний 100 л 360 л/хв 380 В 2 2 кВт Airkraft (AK100-360T-380-ITALY)</name_ua>
         <name>Компресор ремінний 100 л 360 л/хв 380 В 2 2 кВт Airkraft (AK100-360T-380-ITALY)</name>
         <description>Компресор ремінний 100 л, 360 л/хв, 380 В, 2,2 кВт AIRKRAFT AK100-360T-380-ITALY. Компресор повітряний ремінний&amp;nbsp;AIRKRAFT AK100-360T-380-ITALY&amp;nbsp;— це ремінний професійний компресор, призначений для шиномонтажних і ремонтно-будівельних робіт, а також на дачі та в гаражі. Компресор виробляється в Італії.&amp;nbsp; Технічні особливості: чавунний поршневий блок; візуальний контроль тиску в ресивері та на вихід (манометри); регулювання тиску на виході; візуальний контроль оливи в компресорі (оглядове вікно); електромеханічний блок керування тиском у ресивері; запобіжний механічний клапан високого тиску; дренажний клапан для зливання конденсату; швидкознімний роз'єм під'єднання інструмента; зручний держак для переміщення компресора; змінний повітряний фільтр; колеса та упори в комплекті.</description>
@@ -82786,14 +82786,14 @@ Torx
         <param name="Бренд">Toptul</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013951840" available="false">
+      <offer id="1013951840" available="true">
         <price>406</price>
         <currencyId>UAH</currencyId>
         <categoryId>59</categoryId>
         <picture>https://images.prom.ua/1925062516_razvertka-ruchnaya-reguliruemaya.jpg</picture>
         <vendor>Без бренда</vendor>
         <article>РАЗВ1011В</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Розгортка ручна регульована 10-10 75 Вінниця Без бренда (РАЗВ1011В)</name_ua>
         <name>Розгортка ручна регульована 10-10 75 Вінниця Без бренда (РАЗВ1011В)</name>
         <description>Розгортка ручна регульована 10-10,75 мм (Вінниця)</description>
@@ -89524,14 +89524,14 @@ Torx
         <param name="Вид" paramid="28840" valueid="31525">Пневматичні</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
-      <offer id="1045591557" available="true">
+      <offer id="1045591557" available="false">
         <price>10410</price>
         <currencyId>UAH</currencyId>
         <categoryId>31</categoryId>
         <picture>https://images.prom.ua/2035930300_domkrat-pnevmaticheskij-professionalnyj.jpg</picture>
         <vendor>Airkraft</vendor>
         <article>JP-3PRO-SH</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Домкрат пневматичний професійна коротка ручка 4 2 т Airkraft (JP-3PRO-SH)</name_ua>
         <name>Домкрат пневматичний професійна коротка ручка 4 2 т Airkraft (JP-3PRO-SH)</name>
         <description>Домкрат пневматичний професійна коротка ручка 4,2 т AIRKRAFT JP-3PRO-SH &amp;nbsp; Пневматичний домкрат&amp;nbsp; JP-3PRO-SH AIRKRAFT &amp;nbsp;являє собою професійний підіймальний пристрій&amp;nbsp;для вивішування одного з коліс автомобіля,&amp;nbsp; у такий спосіб забезпечуючи додатковий простір у зоні ремонту або обслуговування. Робочий діапазон домкрата дає змогу підіймати автомобілі як із невеликим дорожнім просвітом, так і високі позашляховики. Конструкція домкрата призначена для підіймання автомобілів вагою до 4,2 тонн. &amp;nbsp; Переваги: зручний пульт спуску/підіймання домкрата (разом кранів у старій моделі). Клапан пневматичний виготовлений зі спеціальних кольорових металів. Корпус дюралюмінієвий, золотники з латуні; збільшений діаметр плями контакту на 30% до 120 мм. Використовується спеціальна зносостійка гумова опора; болти підвищеної міцності. Всі силові деталі закріплені болтами підвищеного класу міцності, а саме 8,8 за ГОСТ 1759.4-87 (ISO 898.1-78); штамповане сталеве кільце з листа завтовшки 6 мм. Забезпечує герметичне прилягання гумової гофри в сталевій кришці та основі домкрата; гумова гофра з капроновим кордом і силовими кільцями зі сталевого корду. Висока якість лиття гуми; обладнаний клапаном аварійного скидання тиску. &amp;nbsp; Характеристики: Вантажопідіймальність: 4,2 тонни Висота підхоплення: 165 мм Висота підйому: 475 мм Довжина ручки: 450 мм Вага: 17 кг Розміри: 700х300х200 мм &amp;nbsp; &amp;nbsp; &amp;nbsp;</description>
@@ -92230,7 +92230,7 @@ Torx
         <param name="Бренд">Benetech</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
-      <offer id="1120632027" available="true">
+      <offer id="1120632027" available="false">
         <price>3410</price>
         <currencyId>UAH</currencyId>
         <categoryId>89</categoryId>
@@ -92243,7 +92243,7 @@ Torx
         <picture>https://images.prom.ua/2204887650_pirometr-termopara-50-1050c.jpg</picture>
         <vendor>wintact</vendor>
         <article>WT323E</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Пірометр термопара — 50-1050 °C wintact (WT323E)</name_ua>
         <name>Пірометр термопара — 50-1050 °C wintact (WT323E)</name>
         <description>Безконтактний інфрачервоний термометр (пірометр) в дисплей, термопара — 50-1050 °C, 12:1, EMS=0,1-1&amp;nbsp; WINTACT WT323E &amp;nbsp; Пірометр WT323E &amp;nbsp;належить до нової лінійки пірометрів компанії Wintact. Цей пірометр виготовлений у захищеному корпусі та обладнаний кольоровим дисплеєм і круговим лазером. Перевага нової моделі полягає в можливості в ручну налаштовувати коефіцієнт EMS у діапазоні від 0,1 до 1,00. Що дає змогу неабияк розширити сферу застосування (наприклад, тепер ви можете ефективно вимірювати матеріали з блискучими поверхнями — алюміній, бронзу, сталь і багато іншого). Перевагами цієї моделі також є наявність функції УФ-лампи, можливість сигналізації різниці температур і сигналізація плісняви, можливість вимірювання температури та вологості довкілля. Також до пірометра є можливість під'єднати термопару К-типу. З пірометром постачається термопара К-типу з діапазоном вимірювання від 0 до 250 °C.</description>
@@ -96305,14 +96305,14 @@ Torx
         <param name="Вид" paramid="243838" valueid="3867828">Стандартні</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1166915635" available="false">
+      <offer id="1166915635" available="true">
         <price>880</price>
         <currencyId>UAH</currencyId>
         <categoryId>38</categoryId>
         <picture>https://images.prom.ua/1894968301_semnik-soshki-universalnyj.jpg</picture>
         <vendor>HESHITOOLS</vendor>
         <article>HS-E3323</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Знімач сошки універсальний 33 мм HESHITOOLS (HS-E3323)</name_ua>
         <name>Знімач сошки універсальний 33 мм HESHITOOLS (HS-E3323)</name>
         <description>Знімач сошки універсальний 33 мм</description>
@@ -110536,14 +110536,14 @@ Torx
         <param name="Бренд">TOPTUL</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1559711785" available="true">
+      <offer id="1559711785" available="false">
         <price>52900</price>
         <currencyId>UAH</currencyId>
         <categoryId>135</categoryId>
         <picture>https://images.prom.ua/3601325488_shtabeler-gidravlicheskij-15.jpg</picture>
         <vendor>TOPTUL</vendor>
         <article>HS1516PMEP</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Штабелер гідравлічний 1.5 т висота підйому 85-1600мм вила 1150*330-830мм PU ролики TOPTUL (HS1516PMEP)</name_ua>
         <name>Штабелер гідравлічний 1.5 т висота підйому 85-1600мм вила 1150*330-830мм PU ролики TOPTUL (HS1516PMEP)</name>
         <description>Штабелер гідравлічний 1.5 т, висота підйому 85-1600мм, віла 1150*330-830мм, PU ролики POWERLIFT HS1516PMEP</description>
@@ -125651,7 +125651,7 @@ Torx
         <param name="Бренд">wintact</param>
         <param name="Країна-виробник товару">Китай</param>
       </offer>
-      <offer id="2443939607" available="true">
+      <offer id="2443939607" available="false">
         <price>4090</price>
         <currencyId>UAH</currencyId>
         <categoryId>103</categoryId>
@@ -125660,7 +125660,7 @@ Torx
         <picture>https://images.prom.ua/6430060813_platformennaya-telezhka-dlya.jpg</picture>
         <vendor>Toptul</vendor>
         <article>TCCC0107</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Платформний візок для модульних ящиків TCC0107 Toptul (TCCC0107)</name_ua>
         <name>Платформний візок для модульних ящиків TCC0107 Toptul (TCCC0107)</name>
         <description>Платформний візок для модульних ящиків TOPTUL TCCC0107 &amp;mdash; це зручний і надійний аксесуар для транспортування інструментів і обладнання в модульних ящиках. Він виготовлений із міцного ABS-пластику, що забезпечує високу стійкість до навантажень і тривалий термін експлуатації. Основні характеристики: Матеріал: Міцний ABS-пластик, що забезпечує високу міцність і стійкість до зношування. Максимальне навантаження: 100 кг, що дає змогу використовувати візок для транспортування великої кількості інструментів. Зручність використання: Великі ручки для надійного захоплення та легкого переміщення візка. Рухливість: Візок обладнаний чотирма поворотними колесами, два з яких мають гальмо безпеки, що забезпечує контрольоване переміщення й фіксацію на місці. Сумісність: Розроблений для використання з модульними шухлядами TOPTUL (артикул TBCE0202/TBBE0502/TBBE0602/TBBE0702), що дає змогу зручно складати та транспортувати інструменти разом із їхніми контейнерами. Цей платформний візок забезпечує легке та безпечне переміщення модульних ящиків TOPTUL, що робить його ідеальним вибором для автомайстерень, СТО та будь-яких майстерень, де необхідно зручно транспортувати інструменти. Завдяки великій вантажності та маневровим колесам, цей візок стане незамінним помічником під час організації робочого простору.</description>

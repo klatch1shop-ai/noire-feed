@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 07:30">
+<yml_catalog date="2026-12-14 07:30">
 <offers>
 <offer id="Q0003-F1" available="false">
     <price>1610.00</price>
@@ -395018,7 +395018,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68586" available="true">
+<offer id="Q68586" available="false">
     <price>2580.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -424193,7 +424193,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QIV-Q2-7-BK-Opel" available="true">
+<offer id="QIV-Q2-7-BK-Opel" available="false">
     <price>14530.00</price>
     <category code="2866">Автомагнітоли</category>
     <attribute_set code="2866">Автомагнітоли</attribute_set>
