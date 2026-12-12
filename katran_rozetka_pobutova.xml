@@ -187,7 +187,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/f6/85/f6850e37e0ea6635d25811b984a7c7887bb44715.jpg</picture>
         <vendor>Ariston</vendor>
         <article>3201453</article>
-        <stock_quantity>19</stock_quantity>
+        <stock_quantity>18</stock_quantity>
         <name>Бойлер Ariston BLU1 R 50 V 1,5K PL DRY (3201453)</name>
         <name_ua>Бойлер Ariston BLU1 R 50 V 1,5K PL DRY (3201453)</name_ua>
         <description>&lt;p&gt;Бойлер Ariston 3201453 — це настінний вертикальний водонагрівач об'ємом 50 л, призначений для стабільного забезпечення гарячою водою побутових потреб. Модель оснащена сухим мідним ТЕНом потужністю 1500 Вт, який нагріває повний бак приблизно за 1.45 години, а механічний регулятор температури на корпусі та механічний індикатор дозволяють просто й наочно керувати роботою приладу.&lt;/p&gt;
@@ -251,7 +251,7 @@
         <param name="Колір">Білий</param>
         <param name="Додаткові характеристики">Збільшений магнієвий анод&lt;br /&gt;Технологія незмішування холодної і гарячої води NANOMIX&lt;br /&gt;Термостат з подвійним запобіжником&lt;br /&gt;Товщина термоізоляції 18.5 мм&lt;br /&gt;Мідний ТЕН</param>
       </offer>
-      <offer id="3201454" available="true">
+      <offer id="3201454" available="false">
         <price>9590</price>
         <currencyId>UAH</currencyId>
         <categoryId>82795</categoryId>
@@ -260,7 +260,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/68/68/6868c3b44369c984e16cb4ddc3a58dd96c038f48.jpg</picture>
         <vendor>ARISTON</vendor>
         <article>3201454</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Бойлер ARISTON BLU1 R PL DRY 80л Сухий тен цилідричний (3201454)</name>
         <name_ua>Бойлер ARISTON BLU1 R PL DRY 80л Сухий тен цилідричний (3201454)</name_ua>
         <description>&lt;p&gt;Бойлер ARISTON BLU1 R PL DRY, Об'єм, л: 80. Тип встановлення: настінний. Установка: вертикальна. Потужність : 1500 Вт.Тип нагрівального елемента (ТЕНа): сухий" ТЕН Тип управління: механічне. Форма: циліндрична. Матеріал внутрішнього бака: Сталь. Габарити (ВхШхГ): 75,8x45x48 см. Колір: Білий&lt;/p&gt;</description>
@@ -638,7 +638,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/57/d5/57d556293ddd02bcc70b6cb9c50915e477c04c3a.jpg</picture>
         <vendor>ARISTON</vendor>
         <article>3100909</article>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Бойлер ARISTON VELIS PRO DRY WIFI 80 EU (3100909)</name>
         <name_ua>Бойлер ARISTON VELIS PRO DRY WIFI 80 EU (3100909)</name_ua>
         <description>&lt;p&gt;Бойлер ARISTON VELIS PRO DRY WIFI 80 EU, Тип установки: настінний. Установка: вертикальна. Потужність 1500 Вт. Обсяг: 80 л. Тен: Сухий. Тип управління: механічне. Форма: циліндрична. Габарити (ВхШхГ): 118,5х57х33,5 см. Колір: білий&lt;/p&gt;</description>
@@ -699,7 +699,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/b1/80/b180942132de707003696dd79f7c5a3d34813ccd.jpg</picture>
         <vendor>Nova Tec</vendor>
         <article>NT-S 50</article>
-        <stock_quantity>37</stock_quantity>
+        <stock_quantity>35</stock_quantity>
         <name>Водонагрівач Nova Tec Novatec NT-S 50 (NT-S 50)</name>
         <name_ua>Водонагрівач Nova Tec Novatec NT-S 50 (NT-S 50)</name_ua>
         <description>&lt;p&gt;Водонагрівач Nova Tec NT-S 50 — це настінна вертикальна модель об'ємом 50 л, призначена для забезпечення гарячою водою побутових потреб. Циліндричний сталевий бак із покриттям поєднується з мокрим нагрівальним елементом потужністю 1200 Вт, що дозволяє нагрівати воду до максимальної температури 77 °C. Час нагріву становить 2.40 год.&lt;/p&gt;
@@ -768,7 +768,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/90/ae/90ae5cb3907419385b5d392a8ddcb5350b06601d.jpg</picture>
         <vendor>Nova Tec</vendor>
         <article>NT-S 80</article>
-        <stock_quantity>35</stock_quantity>
+        <stock_quantity>33</stock_quantity>
         <name>Бойлер Nova Tec NT-S 80 Standard Мокрий тен циліндричний</name>
         <name_ua>Бойлер Nova Tec NT-S 80 Standard Мокрий тен циліндричний</name_ua>
         <description>&lt;p&gt;Бойлер Nova Tec NT-S 80 Standard, Об'єм: 80л. Потужність: 1500Вт. Тип нагрівального елемента: відкритий (мокрий) Кількість ТЕНів: 1. Тип керування: механічне. Форма: циліндрична (кругла). Тип установки: вертикальна. Матеріал внутрішнього бака: емальований. Номінальний тиск - 6 бар. Габарити (В*Ш*Г): 735x460x460 мм Колір: Білий&lt;/p&gt;</description>
@@ -4265,7 +4265,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/97/20/972044a8998662c8c75cac54cf98da4bcefc87fe.jpg</picture>
         <vendor>Whirlpool</vendor>
         <article>WHC18D011C1SF</article>
-        <stock_quantity>18</stock_quantity>
+        <stock_quantity>17</stock_quantity>
         <name>Вбудований холодильник Whirlpool WHC18D011C1 SF (WHC18D011C1SF)</name>
         <name_ua>Вбудований холодильник Whirlpool WHC18D011C1 SF (WHC18D011C1SF)</name_ua>
         <description>&lt;p&gt;Вбудований двокамерний холодильник &lt;b&gt;Whirlpool WHC18D011C1SF&lt;/b&gt; створений для тих, хто цінує порядок у кухонному просторі та надійність у щоденному зберіганні продуктів. Завдяки вбудованому способу встановлення модель органічно вписується в кухонні меблі, а приховані горизонтальні ручки та білий колір роблять її візуально стриманою. Загальний об'єм 268 л і нижнє розташування морозильної камери забезпечують зручний доступ до продуктів, а електронне керування спрощує налаштування режимів роботи.&lt;/p&gt;
@@ -5589,7 +5589,7 @@
         <param name="Колір корпусу">Білий</param>
         <param name="Функції">Автовимикання / Автоповорот / Захист від перегріву</param>
       </offer>
-      <offer id="MG602X0D626E" available="true">
+      <offer id="MG602X0D626E" available="false">
         <price>578</price>
         <currencyId>UAH</currencyId>
         <categoryId>4675058</categoryId>
@@ -5597,7 +5597,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/ce/de/cede5bb1a8998c92fcba2fd8d627524b7af6becc.jpg</picture>
         <vendor>Magio</vendor>
         <article>MG-602</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Випрямляч для волосся Magio MG-602 (MG-602)</name>
         <name_ua>Випрямляч для волосся Magio MG-602 (MG-602)</name_ua>
         <description>&lt;p&gt;Випрямляч Magio MG-602 — це побутовий прилад для догляду за волоссям, який працює від мережі 220 В. Механічне керування робить його простим і зручним у використанні: достатньо увімкнути прилад, і він готовий до роботи. Дисплей показує індикацію нагріву, тож ви завжди бачите, коли щипці досягли робочої температури.&lt;/p&gt;
@@ -5746,7 +5746,7 @@
         <picture>https://usa1.tail3a617f.ts.net/img/katran/HS-R350PT_1.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>HS-R350PT</article>
-        <stock_quantity>11</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <name>Випрямляч для волосся Ardesto HS-R350PT Pink Touch (HS-R350PT)</name>
         <name_ua>Випрямляч для волосся Ardesto HS-R350PT Pink Touch (HS-R350PT)</name_ua>
         <description>&lt;p&gt;Випрямляч Ardesto HS-R350PT створений для тих, хто хоче отримати гладку зачіску без зайвих зусиль. Керамічне покриття нагрівального елемента забезпечує рівномірне ковзання пластин по волоссю, а електронне керування з терморегулятором дозволяє налаштувати температуру нагріву в діапазоні від 110 до 200 °C відповідно до типу волосся. LED-індикація нагріву допомагає контролювати роботу пристрою.&lt;/p&gt;
@@ -5849,7 +5849,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/94/07/9407e73317da0ab6bf11dd4c6d0cad0a25b3c6d4.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>HS-Y700PERL</article>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Випрямляч для волосся Ardesto HS-Y700PERL Pearl Cream (HS-Y700PERL)</name>
         <name_ua>Випрямляч для волосся Ardesto HS-Y700PERL Pearl Cream (HS-Y700PERL)</name_ua>
         <description>&lt;p&gt;Випрямляч Ardesto HS-Y700PERL — це побутовий прилад для створення гладкої зачіски, який поєднує керамічне покриття нагрівального елемента з механічним керуванням. Пластини розміром 10 х 2.5 см і діаметр щипців 25 мм дають змогу працювати з різними типами волосся, а діапазон нагріву від 140 до 230 °C із п'ятьма температурними режимами дозволяє підібрати комфортний рівень для конкретної зачіски.&lt;/p&gt;
@@ -6339,7 +6339,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/cc/bb/ccbb92b3228b9971acde49ae2a80d5dc555b60a1.jpg</picture>
         <vendor>Minola</vendor>
         <article>HBI 5614 BL 1000 LED</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name>Витяжка повновбудована Minola HBI 5614 BL 1000 LED (HBI 5614 BL 1000 LED)</name>
         <name_ua>Витяжка повновбудована Minola HBI 5614 BL 1000 LED (HBI 5614 BL 1000 LED)</name_ua>
         <description>&lt;p&gt;Вбудована витяжка &lt;b&gt;Minola HBI 5614 BL 1000 LED&lt;/b&gt; у чорному глянцевому оформленні створена для монтажу в шафу та гармонійно поєднується з сучасними кухонними меблями. Продуктивність до 1000 м³/год забезпечує ефективне відведення повітря під час активного приготування, а три швидкості керування кнопками дозволяють обирати потрібний режим роботи.&lt;/p&gt;
@@ -7353,7 +7353,7 @@
         <picture>https://usa1.tail3a617f.ts.net/img/katran/HPL-522-BL_1.jpg</picture>
         <vendor>Minola</vendor>
         <article>HPL 522 BL</article>
-        <stock_quantity>13</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <name>Витяжка MINOLA HPL 522 BL Пристінна плоска</name>
         <name_ua>Витяжка MINOLA HPL 522 BL Пристінна плоска</name_ua>
         <description>&lt;p&gt;Витяжка MINOLA HPL 522 BL Тип монтажу: Пристінний.Продуктивність: 450 куб. м / год. Тип управління: Кнопкове. Дисплей: немає.Таймер: немає. Кількість швидкостей: 3. Габарити (ВхШхГ): 14х49,5х44 см. Колір: Чорний&lt;/p&gt;</description>
@@ -7828,7 +7828,7 @@
         <picture>https://usa1.tail3a617f.ts.net/img/katran/HPL-622-I_1.jpg</picture>
         <vendor>Minola</vendor>
         <article>HPL 622 I</article>
-        <stock_quantity>13</stock_quantity>
+        <stock_quantity>11</stock_quantity>
         <name>Витяжка Minola HPL 622 I (HPL 622 I)</name>
         <name_ua>Витяжка Minola HPL 622 I (HPL 622 I)</name_ua>
         <description>&lt;p&gt;Витяжка Minola HPL 622 I — це пристінна модель шириною 59.9 см у нержавіючій сталі зі скляним козирком, яка поєднує практичність і витончений вигляд. Продуктивність 450 м³/год достатня для щоденного готування, а рекомендована площа приміщення становить 15 м². Компактна ширина 595 мм дозволяє легко монтувати витяжку в обмежений простір, а плаский тип і невелика висота 8.5 см роблять її зручною для встановлення над робочою зоною.&lt;/p&gt;
@@ -7926,7 +7926,7 @@
         <picture>https://usa1.tail3a617f.ts.net/img/katran/HPL-622-WH_1.jpg</picture>
         <vendor>Minola</vendor>
         <article>HPL 622 WH</article>
-        <stock_quantity>16</stock_quantity>
+        <stock_quantity>15</stock_quantity>
         <name>Витяжка MINOLA HPL 622 WH Пристінна плоска</name>
         <name_ua>Витяжка MINOLA HPL 622 WH Пристінна плоска</name_ua>
         <description>&lt;p&gt;Витяжка MINOLA HPL 622 WH Тип монтажу: Пристінний .Продуктивність: 450 куб. м / год. Тип управління: Кнопковий. Дисплей: немає. Кількість швидкостей: 3 Габарити (ВхШхГ):10х59,5х47,5 см. Колір: Білий&lt;/p&gt;</description>
@@ -8845,7 +8845,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/fd/78/fd781a6a821f80d902aedb67c41eb139dde4f94c.jpg</picture>
         <vendor>Minola</vendor>
         <article>HTL 6614 BL 1000 LED</article>
-        <stock_quantity>3</stock_quantity>
+        <stock_quantity>2</stock_quantity>
         <name>Телескопічна витяжка Minola HTL 6614 BL 1000 LED (HTL 6614 BL 1000 LED)</name>
         <name_ua>Телескопічна витяжка Minola HTL 6614 BL 1000 LED (HTL 6614 BL 1000 LED)</name_ua>
         <description>&lt;p&gt;Телескопічна витяжка &lt;b&gt;Minola HTL 6614 BL&lt;/b&gt; — практичне рішення для тих, хто цінує порядок на кухні та хоче приховати техніку за фасадом шафи. Модель встановлюється у шафу, тому вона гармонійно вписується в кухонні меблі й не порушує цілісності інтер'єру. Глянцевий чорний колір надає пристрою стриманого та сучасного вигляду.&lt;/p&gt;
@@ -9300,7 +9300,7 @@
         <param name="Країна-виробник товару">Китай</param>
         <param name="Кількість швидкостей">3</param>
       </offer>
-      <offer id="BI5652BL1000LEDX6D998F" available="true">
+      <offer id="BI5652BL1000LEDX6D998F" available="false">
         <price>4099</price>
         <currencyId>UAH</currencyId>
         <categoryId>80140</categoryId>
@@ -9316,7 +9316,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/08/43/0843033923b3961a2e81676b532101739ea75d09.jpg</picture>
         <vendor>Perfelli</vendor>
         <article>BI 5652 BL 1000 LED</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витяжка Perfelli BI 5652 BL 1000 LED (BI 5652 BL 1000 LED)</name>
         <name_ua>Витяжка Perfelli BI 5652 BL 1000 LED (BI 5652 BL 1000 LED)</name_ua>
         <description>&lt;p&gt;Вбудована витяжка Perfelli BI 5652 BL 1000 LED — це практичне рішення для кухні, де техніка має бути непомітною, але ефективною. Модель монтується у шафу, тому її чорний глянцевий корпус органічно вписується в сучасні меблі та не порушує цілісності інтер'єру. Продуктивність до 1000 м³/год забезпечує інтенсивне очищення повітря навіть під час активного приготування, а три швидкості дають змогу обирати оптимальний режим для щоденних задач.&lt;/p&gt;
@@ -9407,7 +9407,7 @@
         <param name="Кількість ламп освітлення">2 x 2 Вт</param>
         <param name="Кількість швидкостей">3</param>
       </offer>
-      <offer id="BI5652I1000LEDX7C09C1" available="true">
+      <offer id="BI5652I1000LEDX7C09C1" available="false">
         <price>4370</price>
         <currencyId>UAH</currencyId>
         <categoryId>80140</categoryId>
@@ -9423,7 +9423,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/fd/f5/fdf50aa17ec76f9ce2c70b18adaa25d8a24f06cd.jpg</picture>
         <vendor>Perfelli</vendor>
         <article>BI 5652 I 1000 LED</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Витяжка Perfelli BI 5652 I 1000 LED (BI 5652 I 1000 LED)</name>
         <name_ua>Витяжка Perfelli BI 5652 I 1000 LED (BI 5652 I 1000 LED)</name_ua>
         <description>&lt;p&gt;Витяжка Perfelli BI 5652 I — це вбудована модель, призначена для монтажу в шафу, що дозволяє зберегти цілісність кухонного інтер’єру та приховати техніку за фасадом меблів. Корпус виготовлений з нержавіючої сталі, а декор також виконано з нержавіючої сталі, що надає пристрою стійкого до забруднень і легкого в догляді вигляду. Завдяки ширині 52 см, висоті 29 см та глибині 28 см витяжка компактно розміщується у шафі, а діаметр патрубку повітроводу 150 мм спрощує підключення до вентиляційної системи.&lt;/p&gt;
@@ -10653,7 +10653,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/57/c5/57c5de08302dc487bd0693be2fa4455c837e7a4f.jpg</picture>
         <vendor>WHP</vendor>
         <article>WHP Jack 80</article>
-        <stock_quantity>13</stock_quantity>
+        <stock_quantity>12</stock_quantity>
         <name>Водонагрівач WHP Jack 80 Сухий тен цилідричний</name>
         <name_ua>Водонагрівач WHP Jack 80 Сухий тен цилідричний</name_ua>
         <description>&lt;p&gt;Водонагрівач (бойлер) WHP Jack 80, Об'єм: 80 л. Тип встановлення: Настінний. Потужність: 2000Вт (2*1000 Вт). Тип нагрівального елемента ТЕНа - Прихований ("сухий"). Форма бака: Циліндрична. Кількість ТЕНів - 2. Форма бойлера: цидіндричний, настінний, установка вертикальна, магнієвий анод Тип управління : механічне. Матеріал внутрішнього бака: Сталь покрита емаллю з іонами срібла. Регулятор температури: Відкритий (на корпусі). Робочий тиск води: 8 бар. Габарити (В*Ш*Г): 760*460*460 мм. Колір: Білий&lt;/p&gt;</description>
@@ -10818,7 +10818,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/aa/bf/aabf20b0801058ed47301b8d5983e46f743b029d.jpg</picture>
         <vendor>Hansa</vendor>
         <article>FCGX63193</article>
-        <stock_quantity>2</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Плита Hansa FCGX63193 (FCGX63193)</name>
         <name_ua>Плита Hansa FCGX63193 (FCGX63193)</name_ua>
         <description>&lt;p&gt;Газова плита &lt;b&gt;Hansa FCGX63193&lt;/b&gt; у корпусі з нержавіючої сталі — практичне рішення для щоденного приготування. Варильна поверхня з чотирма конфорками різної потужності та чавунними решітками дозволяє зручно розподіляти посуд: найпотужніша конфорка діаметром 9.4 см і потужністю 3.0 кВт підходить для швидкого нагрівання великих ємностей, а компактна конфорка 4.6 см на 1 кВт — для невеликих каструль. Скляна кришка захищає поверхню, коли плита не використовується, а висувний ящик для посуду додає місця для зберігання.&lt;/p&gt;
@@ -13164,7 +13164,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/79/d9/79d96d443dc7d09cfd47565c120f049d46db88dc.jpg</picture>
         <vendor>Holmer</vendor>
         <article>HKS-2025</article>
-        <stock_quantity>30</stock_quantity>
+        <stock_quantity>29</stock_quantity>
         <name>Електрочайник Holmer HKS-2025 (HKS-2025)</name>
         <name_ua>Електрочайник Holmer HKS-2025 (HKS-2025)</name_ua>
         <description>&lt;p&gt;Електрочайник Holmer HKS-2025 — практичний помічник для щоденного приготування гарячих напоїв. Поєднання пластику та скла в корпусі робить його зручним у використанні, а прозора частина дозволяє легко стежити за процесом кип'ятіння.&lt;/p&gt;
@@ -13973,7 +13973,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/3c/b9/3cb93b7eead7c3addf82ecf97d532575f624ab99.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>FCM-D3100</article>
-        <stock_quantity>4</stock_quantity>
+        <stock_quantity>3</stock_quantity>
         <name>Кавоварка крапельна Ardesto FCM-D3100 (FCM-D3100)</name>
         <name_ua>Кавоварка крапельна Ardesto FCM-D3100 (FCM-D3100)</name_ua>
         <description>&lt;p&gt;Кавоварка Ardesto FCM-D3100 — це крапельна (фільтраційна) модель для приготування меленої кави, розрахована на щоденне використання вдома чи в офісі. Резервуар для води об'ємом 1.5 л дозволяє приготувати кілька порцій за один цикл, а сенсорне керування з дисплеєм робить налаштування простими та зрозумілими. Завдяки регулюванню міцності та об'єму напою можна підлаштувати смак кави під власні вподобання.&lt;/p&gt;
@@ -16470,7 +16470,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/aa/27/aa27cba6304521b7a54c698b6f6c4c5a142308c5.jpg</picture>
         <vendor>Amica</vendor>
         <article>AMGF20M1W</article>
-        <stock_quantity>15</stock_quantity>
+        <stock_quantity>14</stock_quantity>
         <name>Мікрохвильовка Amica AMGF20M1W (AMGF20M1W)</name>
         <name_ua>Мікрохвильовка Amica AMGF20M1W (AMGF20M1W)</name_ua>
         <description>&lt;p&gt;Мікрохвильова піч Amica AMGF20M1W — практичне рішення для щоденного розігрівання страв та приготування простих рецептів на кухні. Модель призначена для окремого встановлення, тож її можна зручно розмістити на робочій поверхні або полиці.&lt;/p&gt;
@@ -16922,7 +16922,7 @@
         <param name="Діаметр поворотного столу">255 мм см</param>
         <param name="Кількість рівнів потужності">6</param>
       </offer>
-      <offer id="GOS825SX4A1C50" available="true">
+      <offer id="GOS825SX4A1C50" available="false">
         <price>3769</price>
         <currencyId>UAH</currencyId>
         <categoryId>80162</categoryId>
@@ -16930,7 +16930,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/d3/3a/d33ac14eeb8224d1b14a87e912b3a1188be45040.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>GO-S825S</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Мікрохвильова піч Ardesto GO-S825S 20л 800Вт механічне управління відкриття ручкою срібляста (GO-S825S)</name>
         <name_ua>Мікрохвильова піч Ardesto GO-S825S 20л 800Вт механічне управління відкриття ручкою срібляста (GO-S825S)</name_ua>
         <description>&lt;p&gt;Мікрохвильова піч Ardesto GO-S825S — практичне рішення для повсякденного розігрівання страв на кухні. Модель призначена для окремого встановлення, тож її можна зручно розмістити на робочій поверхні або полиці без потреби у вбудовуванні.&lt;/p&gt;
@@ -17516,7 +17516,7 @@
         <picture>https://usa1.tail3a617f.ts.net/img/katran/B1RFNE294W_1.jpg</picture>
         <vendor>Beko</vendor>
         <article>B1RFNE294W</article>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>5</stock_quantity>
         <name>Морозильна камера Beko B1RFNE294W (B1RFNE294W)</name>
         <name_ua>Морозильна камера Beko B1RFNE294W (B1RFNE294W)</name_ua>
         <description>&lt;p&gt;Морозильна камера &lt;b&gt;Beko B1RFNE294W&lt;/b&gt; — це окремо встановлюваний прилад соло-типу, призначений для тривалого зберігання продуктів у великих обсягах. Загальний об'єм &lt;strong&gt;260 л&lt;/strong&gt; і п'ять ящиків чи кошиків дають змогу зручно розподілити запаси, а система охолодження &lt;strong&gt;No Frost&lt;/strong&gt; позбавляє потреби в ручному розморожуванні. Інверторний компресор забезпечує стабільну роботу, а рівень шуму &lt;strong&gt;38 дБ&lt;/strong&gt; робить прилад комфортним для розміщення навіть у житлових зонах.&lt;/p&gt;
@@ -17709,7 +17709,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/13/b0/13b0ee12859ff26f64520cb890cee56476c9aeb5.jpg</picture>
         <vendor>Beko</vendor>
         <article>B3RFNE314XB</article>
-        <stock_quantity>5</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Морозильна камера Beko B3RFNE314XB (B3RFNE314XB)</name>
         <name_ua>Морозильна камера Beko B3RFNE314XB (B3RFNE314XB)</name_ua>
         <description>&lt;p&gt;Морозильна камера &lt;b&gt;Beko B3RFNE314XB&lt;/b&gt; — це окремо встановлювана модель соло-типу, призначена для тих, хто потребує значного об'єму для заморожування продуктів. Загальний об'єм &lt;b&gt;286 л&lt;/b&gt; та п'ять ящиків і кошиків дозволяють зручно організувати зберігання запасів. Система охолодження &lt;b&gt;No Frost&lt;/b&gt; запобігає утворенню льоду, тож не потрібно витрачати час на розморожування.&lt;/p&gt;
@@ -17937,7 +17937,7 @@
         <picture>https://usa1.tail3a617f.ts.net/img/katran/FN4172CW_2.jpg</picture>
         <vendor>Gorenje</vendor>
         <article>FN4172CW</article>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <name>Морозильна камера GORENJE FN 4172 CW 1,69см 212л No Frost/6 відділів Білий колір (FN4172CW)</name>
         <name_ua>Морозильна камера GORENJE FN 4172 CW 1,69см 212л No Frost/6 відділів Білий колір (FN4172CW)</name_ua>
         <description>&lt;p&gt;Морозильна камера GORENJE FN 4172 CW, Тип: Морозильна камера окремостояча (соло). Система охолодження морозильної камери: No Frost. Тип компресора: звичайний. Загальний об'єм: 212л. Кількість полиць/секцій: 1.Кількість ящиків/кошиків: 5. Тип керування: Електронне. Дисплей: LED-індикація. Автономне збереження холоду: 11год. Потужність заморожування: 15 кг/24 год. Клас енергоспоживання: E (A++). Габарити (ВхШхГ): 169,1*55*55,7 см. Колір: Білий&lt;/p&gt;</description>
@@ -18288,7 +18288,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/18/d8/18d825600642b2e439d6a18710fc2934ecaa290f.jpg</picture>
         <vendor>Blaufisch</vendor>
         <article>BCF-20DE</article>
-        <stock_quantity>9</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name>Морозильний скринь Blaufisch BCF-20DE (BCF-20DE)</name>
         <name_ua>Морозильний скринь Blaufisch BCF-20DE (BCF-20DE)</name_ua>
         <description>&lt;p&gt;Морозильний Blaufisch BCF-20DE — це скриня, призначена для тривалого зберігання продуктів із загальним об'ємом 200 л. Такий формат корпусу дозволяє зручно розміщувати великі обсяги заморожених продуктів, а білий колір вписується у більшість інтер'єрів.&lt;/p&gt;
@@ -18481,7 +18481,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/b3/85/b385d65d1a060a19e24bacccf6e5ed91a86ccc3b.jpg</picture>
         <vendor>Indesit</vendor>
         <article>INCF2464UA</article>
-        <stock_quantity>8</stock_quantity>
+        <stock_quantity>7</stock_quantity>
         <name>Морозильна камера Indesit INCF 2464 UA (INCF2464UA)</name>
         <name_ua>Морозильна камера Indesit INCF 2464 UA (INCF2464UA)</name_ua>
         <description>&lt;p&gt;Морозильна камера Indesit INCF2464UA — практичне рішення для зберігання запасів продуктів вдома. Завдяки компактній висоті 84.5 см вона зручно розміщується навіть у невеликих приміщеннях, а глибина 61.5 см дозволяє вписати її в стандартну лінійку кухонних меблів.&lt;/p&gt;
@@ -19329,7 +19329,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/02/58/0258ff613f33f998b672333046b7d7ecef54e536.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>VC-I-B800GB</article>
-        <stock_quantity>6</stock_quantity>
+        <stock_quantity>4</stock_quantity>
         <name>Пилосос для сухого прибирання Ardesto VC-I-B800GB чорно-бронзовий (VC-I-B800GB)</name>
         <name_ua>Пилосос для сухого прибирання Ardesto VC-I-B800GB чорно-бронзовий (VC-I-B800GB)</name_ua>
         <description>&lt;p&gt;Пилосос Ardesto VC-I-B800GB — це надійний помічник для регулярного прибирання дому, який поєднує класичну систему збору пилу з мішком та зручність щоденного використання. Модель оснащена екодвигуном потужністю 800 Вт, а регулювання потужності на корпусі дозволяє обирати оптимальний режим роботи залежно від типу поверхні. Пилосбірник об'ємом 2.5 л дає змогу прибирати без частих зупинок, а індикатор заповнення вчасно підкаже, коли мішок потрібно замінити.&lt;/p&gt;
@@ -20128,7 +20128,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/43/8c/438c47934e7b0561e6f26828c9d0a490b8a90e00.jpg</picture>
         <vendor>Vimar</vendor>
         <article>VVC-221B</article>
-        <stock_quantity>31</stock_quantity>
+        <stock_quantity>30</stock_quantity>
         <name>Пилосос контейнерний Vimar VVC-221B (VVC-221B)</name>
         <name_ua>Пилосос контейнерний Vimar VVC-221B (VVC-221B)</name_ua>
         <description>&lt;p&gt;Пилосос Vimar VVC-221B — практичний вибір для щоденного прибирання оселі. Модель контейнерного типу працює без мішка, тож спорожняти пилозбірник можна швидко й без зайвих витрат на витратні матеріали.&lt;/p&gt;
@@ -20902,7 +20902,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/e0/2c/e02c7d9d658704381d7bf660d335ce42da107828.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>TI-S1200</article>
-        <stock_quantity>25</stock_quantity>
+        <stock_quantity>23</stock_quantity>
         <name>Праска Ardesto TI-S1200 1200 Вт (TI-S1200)</name>
         <name_ua>Праска Ardesto TI-S1200 1200 Вт (TI-S1200)</name_ua>
         <description>&lt;p&gt;Праска Ardesto TI-S1200 — практичний вибір для щоденного догляду за одягом. Керамічна підошва забезпечує рівномірне ковзання по тканинах, а подавання пари 15 г/хв допомагає швидше розгладжувати складки та освіжати речі. Компактні габарити й невелика вага роблять праску зручною у використанні та зберіганні.&lt;/p&gt;
@@ -21257,7 +21257,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/e6/f2/e6f285769b91f461516c7fb3a78380f70df1ed63.jpg</picture>
         <vendor>Magio</vendor>
         <article>MG-134</article>
-        <stock_quantity>11</stock_quantity>
+        <stock_quantity>10</stock_quantity>
         <name>Праска Magio MG-134 (MG-134)</name>
         <name_ua>Праска Magio MG-134 (MG-134)</name_ua>
         <description>&lt;p&gt;Праска Magio MG-134 — практичний вибір для щоденного догляду за одягом. Керамічна підошва забезпечує рівномірне ковзання по тканинах, а система захисту від накипу допомагає підтримувати стабільну роботу пристрою під час прання та прасування речей.&lt;/p&gt;
@@ -21807,7 +21807,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/53/d5/53d59cf848c0de8f8da54d79d1f434100d68f9bb.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>T-F450B</article>
-        <stock_quantity>12</stock_quantity>
+        <stock_quantity>9</stock_quantity>
         <name>Тостер Ardesto T-F450B</name>
         <name_ua>Тостер Ardesto T-F450B</name_ua>
         <description>&lt;p&gt;Тостер Ardesto T-F450B, Потужність: 800 Вт. Кількість відділень: 2. Кількість тостів: 2. Піддон для крихт: немає. Підставка для підігрівання: є. Колір: чорний&lt;/p&gt;</description>
@@ -22187,7 +22187,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/64/4f/644f99453fc560a4698a4b22fe10ae1d0691617a.jpg</picture>
         <vendor>Ardesto</vendor>
         <article>BM-D1500W</article>
-        <stock_quantity>10</stock_quantity>
+        <stock_quantity>8</stock_quantity>
         <name>Хлібопіч на 1300 г 850 Вт Ardesto BM-D1500W (BM-D1500W)</name>
         <name_ua>Хлібопіч на 1300 г 850 Вт Ardesto BM-D1500W (BM-D1500W)</name_ua>
         <description>&lt;p&gt;Хлібопіч Ardesto BM-D1500W — це пристрій для приготування домашнього хліба та випічки, який допоможе урізноманітнити щоденне меню свіжими виробами власного приготування. Завдяки &lt;b&gt;13 програмам&lt;/b&gt; ви можете обирати різні режими роботи під свої потреби — від класичного хліба до інших видів випічки, які підтримує пристрій.&lt;/p&gt;
@@ -22431,7 +22431,7 @@
         <param name="Вага">53 кг</param>
         <param name="EAN">8690842608025</param>
       </offer>
-      <offer id="CNCQ2T518EB" available="true">
+      <offer id="CNCQ2T518EB" available="false">
         <price>20999</price>
         <currencyId>UAH</currencyId>
         <categoryId>80125</categoryId>
@@ -22442,7 +22442,7 @@
         <picture>https://katran.vn.ua/assets/img/shop/products/media/38/d6/38d6dff92c1c592947b3ac312ad38f13cb04a3c3.jpg</picture>
         <vendor>CANDY</vendor>
         <article>CNCQ2T518EB</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name>Холодильник Candy CNCQ2T518EB 1,83м Нульова камера No Frost Чорний</name>
         <name_ua>Холодильник Candy CNCQ2T518EB 1,83м Нульова камера No Frost Чорний</name_ua>
         <description>&lt;p&gt;Холодильник Candy CNCQ2T518EB, Тип холодильника: двокамерний. Заг.корисний об'єм холодильника: 279л. Дисплей: внутрішній. Тип управління: електронне. Корисний об'єм холод. камери: 197 л. Корисний об'єм мор. камери: 82 л. Ти компресора: Звичайний. Система розморожування No Frost (Frost Free): є. Габарити (ВхШхГ): 182,5х54.5х60,2 см. Колір: Чорний&lt;/p&gt;</description>

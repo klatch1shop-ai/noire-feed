@@ -14441,14 +14441,14 @@
         <param name="Розмір посадкового квадрата" paramid="229057" valueid="3481819">1/2</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013892936" available="false">
+      <offer id="1013892936" available="true">
         <price>446</price>
         <currencyId>UAH</currencyId>
         <categoryId>59</categoryId>
         <picture>https://images.prom.ua/1925062516_razvertka-reguliruemaya-ruchnaya.jpg</picture>
         <vendor>Без бренда</vendor>
         <article>РАЗВ1315В</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Розгортка регульована ручна 13 5-15 5 Вінниця Без бренда (РАЗВ1315В)</name_ua>
         <name>Розгортка регульована ручна 13 5-15 5 Вінниця Без бренда (РАЗВ1315В)</name>
         <description>Розгортка ручна регульована 13,5-15,5 мм (Вінниця)</description>
@@ -65509,14 +65509,14 @@ Torx
         <param name="Вид" paramid="243838" valueid="3867828">Стандартні</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013949250" available="false">
+      <offer id="1013949250" available="true">
         <price>2140</price>
         <currencyId>UAH</currencyId>
         <categoryId>117</categoryId>
         <picture>https://images.prom.ua/1923187856_golovka-dvenadtsatigrannaya-toptul.jpg</picture>
         <vendor>Toptul</vendor>
         <article>BAEB2470</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Головка дванадцятигранна 3/4" 70 мм Toptul (BAEB2470)</name_ua>
         <name>Головка дванадцятигранна 3/4" 70 мм Toptul (BAEB2470)</name>
         <description>Головка дванадцятигранна TOPTUL 3/4" 70 мм BAEB2470</description>
@@ -68544,7 +68544,7 @@ Torx
         <param name="Бренд">Toptul</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013949790" available="false">
+      <offer id="1013949790" available="true">
         <price>1090</price>
         <currencyId>UAH</currencyId>
         <categoryId>117</categoryId>
@@ -68552,7 +68552,7 @@ Torx
         <picture>https://images.prom.ua/7084503325_nabor-golovok-s.jpg</picture>
         <vendor>Стандарт</vendor>
         <article>ST-3827</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Набір головок із тріскачкою 3/8" 27 од. Стандарт (ST-3827)</name_ua>
         <name>Набір головок із тріскачкою 3/8" 27 од. Стандарт (ST-3827)</name>
         <description>Набір інструментів торцевих головок з тріскачкою, подовжувач 27 ел. 3/8&amp;quot; STANDART ST-3827 Кожен інструмент у наборі має визначене місце, що полегшує організацію та швидке знаходження потрібного елемента. Завдяки цьому легко помітити, чи якогось інструмента не вистачає. Інструменти виготовлені з високоякісної хромово-ванадієвої сталі (CR-V), що забезпечує їхню довговічність і стійкість до пошкоджень. Сатинове покриття, окрім естетичного вигляду, забезпечує зручність використання та стійкість до стирання. Корпус комплекту з міцного ударостійкого пластику та надійні засувки захищають інструменти під час транспортування. Додатково двокомпонентні рукоятки з антиковзкими вставками гарантують комфорт і безпеку роботи. Характеристика: Призначення: для автомобіля, для ремонту Розміри: 315&amp;times;235&amp;times;360 мм Вага: 12 кг Упаковка: пластиковий кейс Кількість одиниць: 27 шт. Профіль приєднання: 3/8&amp;quot; Комплектація: Головка торцева 6-гранна 3/8&amp;quot;: 6-22, 24 мм Подовжувач 3/8&amp;quot;: 50, 75, 150 мм Свічкова головка 3/8&amp;quot;: 16, 21 мм Кардан 3/8&amp;quot; Тріскачка 3/8&amp;quot; Адаптер з отвором 3/8&amp;quot; Набір відповідає міжнародним стандартам якості, що підтверджується наявними сертифікатами. Це надійне та універсальне рішення для кожного, хто цінує професіоналізм і якість виконання. STANDART &amp;mdash; це марка ручного інструменту та монтажного обладнання, що виробляється в країнах Східної та Південної Азії з 2011 року. Набір інструментів STANDART стане вашим незамінним помічником на багато років. &amp;nbsp;</description>
@@ -82786,14 +82786,14 @@ Torx
         <param name="Бренд">Toptul</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1013951840" available="false">
+      <offer id="1013951840" available="true">
         <price>406</price>
         <currencyId>UAH</currencyId>
         <categoryId>59</categoryId>
         <picture>https://images.prom.ua/1925062516_razvertka-ruchnaya-reguliruemaya.jpg</picture>
         <vendor>Без бренда</vendor>
         <article>РАЗВ1011В</article>
-        <stock_quantity>0</stock_quantity>
+        <stock_quantity>1</stock_quantity>
         <name_ua>Розгортка ручна регульована 10-10 75 Вінниця Без бренда (РАЗВ1011В)</name_ua>
         <name>Розгортка ручна регульована 10-10 75 Вінниця Без бренда (РАЗВ1011В)</name>
         <description>Розгортка ручна регульована 10-10,75 мм (Вінниця)</description>
@@ -110536,14 +110536,14 @@ Torx
         <param name="Бренд">TOPTUL</param>
         <param name="Країна-виробник товару">Тайвань</param>
       </offer>
-      <offer id="1559711785" available="true">
+      <offer id="1559711785" available="false">
         <price>52900</price>
         <currencyId>UAH</currencyId>
         <categoryId>135</categoryId>
         <picture>https://images.prom.ua/3601325488_shtabeler-gidravlicheskij-15.jpg</picture>
         <vendor>TOPTUL</vendor>
         <article>HS1516PMEP</article>
-        <stock_quantity>1</stock_quantity>
+        <stock_quantity>0</stock_quantity>
         <name_ua>Штабелер гідравлічний 1.5 т висота підйому 85-1600мм вила 1150*330-830мм PU ролики TOPTUL (HS1516PMEP)</name_ua>
         <name>Штабелер гідравлічний 1.5 т висота підйому 85-1600мм вила 1150*330-830мм PU ролики TOPTUL (HS1516PMEP)</name>
         <description>Штабелер гідравлічний 1.5 т, висота підйому 85-1600мм, віла 1150*330-830мм, PU ролики POWERLIFT HS1516PMEP</description>
