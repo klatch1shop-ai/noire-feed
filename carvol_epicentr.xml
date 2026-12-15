@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 07:30">
+<yml_catalog date="2026-12-18 07:30">
 <offers>
 <offer id="Q0003-F1" available="false">
     <price>1610.00</price>
@@ -26787,7 +26787,7 @@
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="16-038" available="true">
+<offer id="16-038" available="false">
     <price>1962.00</price>
     <category code="2821">Кабелі та перехідники</category>
     <attribute_set code="2821">Кабелі та перехідники</attribute_set>
@@ -27841,7 +27841,7 @@
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="16-084" available="true">
+<offer id="16-084" available="false">
     <price>3854.00</price>
     <category code="2821">Кабелі та перехідники</category>
     <attribute_set code="2821">Кабелі та перехідники</attribute_set>
@@ -43436,7 +43436,7 @@ KW-Series     Роз'єм для підключення автомагнітол
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="22-613" available="true">
+<offer id="22-613" available="false">
     <price>1400.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -74361,7 +74361,7 @@ KW-Series     Роз'єм для підключення автомагнітол
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QBR-F 2303-09" available="true">
+<offer id="QBR-F 2303-09" available="false">
     <price>1510.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -92208,7 +92208,7 @@ KW-Series     Роз'єм для підключення автомагнітол
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="RN4016" available="true">
+<offer id="RN4016" available="false">
     <price>1262.00</price>
     <category code="2848">Аксесуари для автосигналізацій</category>
     <attribute_set code="2848">Аксесуари для автосигналізацій</attribute_set>
@@ -93264,7 +93264,7 @@ KW-Series     Роз'єм для підключення автомагнітол
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="OP7003" available="true">
+<offer id="OP7003" available="false">
     <price>1262.00</price>
     <category code="2848">Аксесуари для автосигналізацій</category>
     <attribute_set code="2848">Аксесуари для автосигналізацій</attribute_set>
@@ -93573,7 +93573,7 @@ KW-Series     Роз'єм для підключення автомагнітол
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QBR-W VW-0106" available="true">
+<offer id="QBR-W VW-0106" available="false">
     <price>434.00</price>
     <category code="2821">Кабелі та перехідники</category>
     <attribute_set code="2821">Кабелі та перехідники</attribute_set>
@@ -112707,7 +112707,7 @@ KW-Series     Роз'єм для підключення автомагнітол
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QBR-K 8011-39" available="false">
+<offer id="QBR-K 8011-39" available="true">
     <price>4554.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -150040,7 +150040,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64588" available="true">
+<offer id="Q64588" available="false">
     <price>3750.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -150598,7 +150598,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64599" available="true">
+<offer id="Q64599" available="false">
     <price>3380.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157213,7 +157213,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64722" available="true">
+<offer id="Q64722" available="false">
     <price>2880.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157274,7 +157274,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64723" available="true">
+<offer id="Q64723" available="false">
     <price>3050.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157335,7 +157335,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64724" available="true">
+<offer id="Q64724" available="false">
     <price>2990.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157396,7 +157396,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64725" available="true">
+<offer id="Q64725" available="false">
     <price>3160.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157518,7 +157518,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64727" available="true">
+<offer id="Q64727" available="false">
     <price>3160.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157579,7 +157579,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64728" available="true">
+<offer id="Q64728" available="false">
     <price>2990.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157884,7 +157884,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64739" available="true">
+<offer id="Q64739" available="false">
     <price>3050.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -157945,7 +157945,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64740" available="true">
+<offer id="Q64740" available="false">
     <price>2990.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -158128,7 +158128,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64743" available="true">
+<offer id="Q64743" available="false">
     <price>2523.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -158250,7 +158250,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64745" available="true">
+<offer id="Q64745" available="false">
     <price>3160.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -158372,7 +158372,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64747" available="true">
+<offer id="Q64747" available="false">
     <price>3050.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -162094,7 +162094,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64819" available="true">
+<offer id="Q64819" available="false">
     <price>2260.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -162277,7 +162277,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64822" available="true">
+<offer id="Q64822" available="false">
     <price>1710.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -164719,7 +164719,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64868" available="true">
+<offer id="Q64868" available="false">
     <price>2430.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -165324,7 +165324,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64878" available="true">
+<offer id="Q64878" available="false">
     <price>2540.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -166360,7 +166360,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q64895" available="true">
+<offer id="Q64895" available="false">
     <price>2320.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -175773,7 +175773,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65095" available="true">
+<offer id="Q65095" available="false">
     <price>2330.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -175834,7 +175834,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65096" available="true">
+<offer id="Q65096" available="false">
     <price>2940.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -176017,7 +176017,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65099" available="true">
+<offer id="Q65099" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -176078,7 +176078,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65100" available="true">
+<offer id="Q65100" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -176139,7 +176139,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65101" available="true">
+<offer id="Q65101" available="false">
     <price>3270.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -176322,7 +176322,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65104" available="true">
+<offer id="Q65104" available="false">
     <price>2940.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -177664,7 +177664,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65127" available="true">
+<offer id="Q65127" available="false">
     <price>3320.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -177725,7 +177725,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65128" available="true">
+<offer id="Q65128" available="false">
     <price>2990.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -177786,7 +177786,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65129" available="true">
+<offer id="Q65129" available="false">
     <price>2990.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -177908,7 +177908,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65131" available="true">
+<offer id="Q65131" available="false">
     <price>3270.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -178274,7 +178274,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65138" available="true">
+<offer id="Q65138" available="false">
     <price>3050.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -188537,7 +188537,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65362" available="true">
+<offer id="Q65362" available="false">
     <price>2370.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -188659,7 +188659,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65364" available="true">
+<offer id="Q65364" available="false">
     <price>2590.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -188964,7 +188964,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65369" available="true">
+<offer id="Q65369" available="false">
     <price>2320.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -189936,7 +189936,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65388" available="true">
+<offer id="Q65388" available="false">
     <price>2480.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -192118,7 +192118,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65432" available="false">
+<offer id="Q65432" available="true">
     <price>2020.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -192238,7 +192238,7 @@ Excelle XT –  2013-2014&lt;/p&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q65434" available="false">
+<offer id="Q65434" available="true">
     <price>1900.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -367106,7 +367106,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QBR-F 4491-09" available="true">
+<offer id="QBR-F 4491-09" available="false">
     <price>1850.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -370944,7 +370944,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QBR-F 4024-57" available="true">
+<offer id="QBR-F 4024-57" available="false">
     <price>1680.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -376733,7 +376733,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QBR-F 1305-68" available="true">
+<offer id="QBR-F 1305-68" available="false">
     <price>1790.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -385119,7 +385119,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68255" available="true">
+<offer id="Q68255" available="false">
     <price>2910.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -387096,7 +387096,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68298" available="true">
+<offer id="Q68298" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -387340,7 +387340,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68305" available="true">
+<offer id="Q68305" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -387496,7 +387496,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68307" available="true">
+<offer id="Q68307" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -387574,7 +387574,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68308" available="true">
+<offer id="Q68308" available="false">
     <price>2990.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -387852,7 +387852,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68312" available="true">
+<offer id="Q68312" available="false">
     <price>3050.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -387913,7 +387913,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68313" available="true">
+<offer id="Q68313" available="false">
     <price>2940.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -391883,7 +391883,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68404" available="true">
+<offer id="Q68404" available="false">
     <price>2370.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -391944,7 +391944,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68405" available="true">
+<offer id="Q68405" available="false">
     <price>3000.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -392066,7 +392066,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68407" available="true">
+<offer id="Q68407" available="false">
     <price>2810.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -393058,7 +393058,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68431" available="true">
+<offer id="Q68431" available="false">
     <price>3320.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -393244,7 +393244,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68434" available="true">
+<offer id="Q68434" available="false">
     <price>2710.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -396831,7 +396831,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68504" available="true">
+<offer id="Q68504" available="false">
     <price>3270.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -396953,7 +396953,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68506" available="true">
+<offer id="Q68506" available="false">
     <price>3380.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -397136,7 +397136,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68509" available="true">
+<offer id="Q68509" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -397197,7 +397197,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68510" available="true">
+<offer id="Q68510" available="false">
     <price>2330.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -397258,7 +397258,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68511" available="true">
+<offer id="Q68511" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -397380,7 +397380,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68513" available="true">
+<offer id="Q68513" available="false">
     <price>3050.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -397502,7 +397502,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68515" available="true">
+<offer id="Q68515" available="false">
     <price>2990.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -397624,7 +397624,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68517" available="true">
+<offer id="Q68517" available="false">
     <price>3100.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -400251,7 +400251,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68574" available="true">
+<offer id="Q68574" available="false">
     <price>2320.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -406499,7 +406499,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68723" available="true">
+<offer id="Q68723" available="false">
     <price>3600.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -406560,7 +406560,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68724" available="true">
+<offer id="Q68724" available="false">
     <price>3710.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -406743,7 +406743,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="Q68729" available="true">
+<offer id="Q68729" available="false">
     <price>3650.00</price>
     <category code="8743">Перехідні рамки для автомагнітол</category>
     <attribute_set code="8743">Перехідні рамки для автомагнітол</attribute_set>
@@ -419533,7 +419533,7 @@ Audi Q7&lt;/strong&gt;&lt;br&gt;
     <height>100</height>
     <length>200</length>
   </offer>
-<offer id="QBR-W VL-6005" available="true">
+<offer id="QBR-W VL-6005" available="false">
     <price>1570.00</price>
     <category code="2821">Кабелі та перехідники</category>
     <attribute_set code="2821">Кабелі та перехідники</attribute_set>
